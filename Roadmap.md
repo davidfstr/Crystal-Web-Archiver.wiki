@@ -27,6 +27,16 @@ Separate from the release of Crystal itself:
 * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
 * [ ] Alter default project extension to be shorter. Is currently .crystalproj. Suggest .crystal.
 
+Also recommended:
+* [ ] Alter items in entity tree to have distinct icons to explain themselves.
+  (And finalize v1.0 of the visual language.)
+    * ⚓️ = RootResourceNode
+    * 🌐 = NormalResourceNode
+    * 🔗 = LinkedResourceNode
+    * 📁 = ClusterNode
+    * ⠿ = ResourceGroupNode
+    * ⠇ = GroupedLinkedResourcesNode
+
 ### v1.4.0+ (Speculative)
 
 Any of the following items individually are major enough to warrant a release on their own:

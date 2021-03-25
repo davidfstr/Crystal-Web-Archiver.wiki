@@ -36,6 +36,8 @@ Also recommended:
     * 📁 = ClusterNode
     * ⠿ = ResourceGroupNode
     * ⠇ = GroupedLinkedResourcesNode
+    * ---
+    * [ ] Consider using lighter color (medium-gray?) for *undownloaded* items (with no revisions) and a darker color (off-black?) for *downloaded* items (with at least one revision)
 
 ### v1.4.0+ (Speculative)
 

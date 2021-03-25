@@ -31,7 +31,7 @@ Also recommended:
 * [ ] Alter items in entity tree to have distinct icons to explain themselves.
   (And finalize v1.0 of the visual language.)
     * ⚓️ = RootResourceNode
-    * 🌐 = NormalResourceNode
+    * ○/⚫︎/🌐 = NormalResourceNode
     * 🔗 = LinkedResourceNode
     * 📁 = ClusterNode
     * ⠿ = ResourceGroupNode

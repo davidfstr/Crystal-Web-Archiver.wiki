@@ -3,7 +3,7 @@
 * Work on some tasks scheduled for the next release.
     * If you are contributing for the first time, consider looking at [good first issues].
     * See the [Roadmap](Roadmap) for major items in the next release.
-        * If you are not a core contributor, please be sure to **create an issue first before working on any item** to declare to other contributors that you're working on it. Link to created issue from the Roadmap.
+        * Please be sure to **create an issue first before working on any item** to declare to other contributors that you're working on it. Link to created issue from the Roadmap.
     * Browse [high-priority issues] to consider slipping in one as well.
         * No high-priority issues? Consider [medium-priority issues].
     * 🎗️ Every release generally must have at least one [releaseworthy issue].

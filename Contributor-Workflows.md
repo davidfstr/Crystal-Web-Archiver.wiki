@@ -1,4 +1,4 @@
-**Contributors**, repeat forever:
+**Code Contributors**, repeat forever:
 
 * Work on some tasks scheduled for the next release.
     * If you are contributing for the first time, consider looking at [good first issues].

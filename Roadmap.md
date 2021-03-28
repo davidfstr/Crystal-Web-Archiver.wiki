@@ -43,7 +43,7 @@ Also recommended:
 
 ### v1.4.0+ (Speculative)
 
-Any of the following items individually are major enough to warrant a release on their own:
+Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
 * [ ] Support multiple resource revisions, allowing multiple versions of a site to be crawled over time.

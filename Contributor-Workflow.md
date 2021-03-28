@@ -1,6 +1,7 @@
 **Contributors**, repeat forever:
 
 * Work on some tasks scheduled for the next release.
+    * If you are contributing for the first time, consider looking at [good first issues].
     * See the [Roadmap](Roadmap) for major items in the next release.
         * If you are not a core contributor, please be sure to **create an issue first before working on any item** to declare to other contributors that you're working on it. Link to created issue from the Roadmap.
     * Browse [high-priority issues] to consider slipping in one as well.
@@ -27,3 +28,4 @@
 [medium-priority issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Apriority-medium
 [releaseworthy issue]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy
 [low-priority issue]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Apriority-low
+[good first issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22

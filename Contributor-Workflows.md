@@ -1,4 +1,6 @@
-**Code Contributors**, repeat forever:
+### Code Contributors
+
+Repeat forever:
 
 * Work on some tasks scheduled for the next release.
     * If you are contributing for the first time, consider looking at [good first issues].
@@ -11,7 +13,9 @@
 * If sufficient tasks have been completed to cut a release, then actually cut a release.
     * [ ] TODO: Write wiki page RE how to cut a release
 
-**Maintainers**, repeat forever:
+### Maintainers
+
+Repeat forever:
 
 * Are there any new [untyped issues]? Any [unprioritized non-questions]? Any [questions]?
     * Tag with a `type-*` tag.

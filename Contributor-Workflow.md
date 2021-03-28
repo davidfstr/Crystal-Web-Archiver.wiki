@@ -1,4 +1,4 @@
-Repeat forever:
+**Maintainers**, repeat forever:
 
 * Are there any new [untyped issues]? Any [unprioritized non-questions]? Any [questions]?
     * Tag with a `type-*` tag.
@@ -8,10 +8,11 @@ Repeat forever:
         * Compare with existing [low-priority issue]s
     * For questions, shepherd conversation directly to resolution and close.
 
-Meanwhile, repeat forever:
+**Contributors**, repeat forever:
 
 * Work on some tasks scheduled for the next release.
     * See the [Roadmap](Roadmap) for major items in the next release.
+        * If you are not a core contributor, please be sure to **create an issue first before working on any item** to declare to other contributors that you're working on it. Link to created issue from the Roadmap.
     * Browse [high-priority issues] to consider slipping in one as well.
         * No high-priority issues? Consider [medium-priority issues].
     * 🎗️ Every release generally must have at least one [releaseworthy issue].

@@ -1,8 +1,12 @@
 Repeat forever:
 
-* Are there any new [untriaged issues]?
+* Are there any new [untyped issues]? Any [unprioritized non-questions]? Any [questions]?
     * Tag with a `type-*` tag.
-    * For non-questions, elaborate until can assign `priority-*` tag.
+    * For non-questions, elaborate until can assign `priority-*` tag, with stated rationale.
+        * Compare with existing [high-priority issues]
+        * Compare with existing [medium-priority issues]
+        * Compare with existing [low-priority issue]s
+    * For questions, shepherd conversation directly to resolution and close.
 
 Meanwhile, repeat forever:
 
@@ -15,7 +19,9 @@ Meanwhile, repeat forever:
 * If sufficient tasks have been completed to cut a release, then actually cut a release.
     * [ ] TODO: Write wiki page RE how to cut a release
 
-[untriaged issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+-label%3Atype-bug+-label%3Atype-feature+-label%3Atype-bug+-label%3Atype-question
+[untyped issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+-label%3Atype-bug+-label%3Atype-feature+-label%3Atype-bug+-label%3Atype-question
+[unprioritized non-questions]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+-label%3Atype-question+-label%3Apriority-high+-label%3Apriority-medium+-label%3Apriority-low
+[questions]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Atype-question
 [high-priority issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Apriority-high
 [medium-priority issues]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Apriority-medium
 [releaseworthy issue]: https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy

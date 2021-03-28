@@ -24,10 +24,10 @@ Separate from the release of Crystal itself:
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
 * [ ] Auto-updater for native binaries
 * [ ] Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. <s>Maybe the AGPL?</s>
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
 * [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.
 * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
-* [ ] Alter default project extension to be shorter. Is currently .crystalproj. Suggest .crystal.
+* [ ] Consider alter default project extension to be shorter. Is currently .crystalproj. Suggest .crystal.
 
 Also recommended:
 * [ ] Alter items in entity tree to have distinct icons to explain themselves.

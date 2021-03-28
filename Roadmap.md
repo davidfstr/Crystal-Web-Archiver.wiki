@@ -22,7 +22,7 @@ Separate from the release of Crystal itself:
     * [ ] README: Add sizzle video showing how to download various sites
         * ⎋ See the "Sizzle Video Script (Draft)" section in "TODO-2021.txt" on Cathode.
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
-* [ ] Auto-updater for native binaries
+* [ ] Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
 * [ ] Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
 * [ ] Add license that allows others to distribute widely but NOT to sell commercially. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
 * [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.

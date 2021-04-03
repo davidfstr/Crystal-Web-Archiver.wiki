@@ -10,8 +10,18 @@ Repeat forever:
         * No high-priority issues? Consider [medium-priority issues].
     * 🎗️ Every release generally must have at least one [releaseworthy issue].
     * 🎗️ Recommend including at least one [low-priority issue] in each release to ensure they're not completely starved for attention.
-* If sufficient tasks have been completed to cut a release, then actually cut a release.
-    * [ ] TODO: Write wiki page RE how to cut a release
+* If sufficient tasks have been completed to cut a release, then actually **cut a release**:
+    * Update the version number in `src/crystal/__init__.py` if not already done.
+    * Ensure all the automated tests pass.
+    * Review/revise the release notes.
+    * Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).
+    * Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
+      a simple web page like https://xkcd.com/ .
+    * Tag the Git commit as `v#.#.#` for the version.
+    * Create a new Release on GitHub, with the same description as in the release notes,
+      and upload the related binaries.
+    * Update the README to point to the latest binaries.
+    * Announce the release via blog post, Twitter, etc if desired.
 
 ### Maintainers
 

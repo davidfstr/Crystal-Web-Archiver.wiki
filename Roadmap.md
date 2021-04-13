@@ -11,10 +11,10 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
     * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
 
 Separate from the release of Crystal itself:
-* [ ] Do use the export feature to export & host various notable sites I've archived that have fallen off the internet, probably as direct subdomains of dafoster.net (or maybe of: mirror.dafoster.net):
-    * [ ] TMFFA
-    * [ ] PFRI (PRFFA)
-    * [ ] (?) Apple Support Area
+* [ ] Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:
+    * [ ] TMFFA -> tmffa.daarchive.net
+    * [ ] PFRI (PRFFA) -> rakhal.daarchive.net
+    * [ ] (?) Apple Support Area -> ???.daarchive.net
 
 ### v1.3.0 Final
 

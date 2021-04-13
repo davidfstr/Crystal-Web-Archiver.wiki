@@ -30,19 +30,12 @@ Separate from the release of Crystal itself:
 
 Nice to have:
 * [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.
+    * (Huck agrees.)
 * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
 
 Also recommended:
 * [ ] Alter items in entity tree to have distinct icons to explain themselves.
-  (And finalize v1.0 of the visual language.)
-    * ⚓️ = RootResourceNode
-    * ○/⚫︎/🌐 = NormalResourceNode
-    * 🔗 = LinkedResourceNode
-    * 📁 = ClusterNode
-    * ⠿ = ResourceGroupNode
-    * ⠇ = GroupedLinkedResourcesNode
-    * ---
-    * [ ] Consider using lighter color (medium-gray?) for *undownloaded* items (with no revisions) and a darker color (off-black?) for *downloaded* items (with at least one revision)
+  (And finalize v1.0 of the visual language.) [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
 
 ### v1.4.0+ (Speculative)
 

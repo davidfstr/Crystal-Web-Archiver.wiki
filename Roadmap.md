@@ -15,6 +15,18 @@ Separate from the release of Crystal itself:
     * [ ] TMFFA -> tmffa.daarchive.net
     * [ ] PFRI (PRFFA) -> rakhal.daarchive.net
     * [ ] (?) Apple Support Area -> ???.daarchive.net
+    * –––
+    * [ ] xkcd -> xkcd.daarchive.net
+        * 🎗 Needs special robots.txt to prevent indexing, because original site still online
+    * [ ] OtakuWorld + The Big KiSS Page + Jenniverse -> (multiple!)
+        * 🎗 Needs special robots.txt to prevent indexing, because original site still online
+        * –––
+        * -> *.otakuworld.daarchive.net
+        * -> jenniverse.daarchive.net
+        * -> *.unicornjelly.daarchive.net
+        * -> pasteldefender.daarchive.net
+        * -> transsexual.daarchive.net
+        * -> kamishibai.daarchive.net
 
 ### v1.3.0 Final
 

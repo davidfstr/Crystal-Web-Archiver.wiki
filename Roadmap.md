@@ -18,7 +18,7 @@ Separate from the release of Crystal itself:
     * –––
     * [ ] xkcd -> xkcd.daarchive.net
         * 🎗 Needs special robots.txt to prevent indexing, because original site still online
-    * [ ] OtakuWorld + The Big KiSS Page + Jenniverse -> (multiple!)
+    * [ ] (??) OtakuWorld + The Big KiSS Page + Jenniverse -> (multiple!)
         * 🎗 Needs special robots.txt to prevent indexing, because original site still online
         * –––
         * -> *.otakuworld.daarchive.net

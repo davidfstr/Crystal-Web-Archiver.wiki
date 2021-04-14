@@ -33,6 +33,8 @@ Separate from the release of Crystal itself:
 UI Stabilize:
 * [ ] Alter items in entity tree to have distinct icons to explain themselves.
   (And finalize v1.0 of the visual language.) [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
+* [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
+    * ...and expand the "Preview Members" section of the Add Group dialog by default.
 
 Documentation & Marketing: ⭐ (most important component of a Final release)
 * [ ] Improve documentation to be suitable for a non-Beta release...

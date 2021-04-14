@@ -1,6 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.2.0 Beta
+### v1.3.0 Beta
 
 * [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite).
     * Does round out final piece of end-to-end preservation lifecycle: capture, retain, & **share**
@@ -28,28 +28,34 @@ Separate from the release of Crystal itself:
         * -> transsexual.daarchive.net
         * -> kamishibai.daarchive.net
 
-### v1.3.0 Final
+### v1.4.0 Final
 
+UI Stabilize:
+* [ ] Alter items in entity tree to have distinct icons to explain themselves.
+  (And finalize v1.0 of the visual language.) [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
+
+Documentation & Marketing: ⭐ (most important component of a Final release)
 * [ ] Improve documentation to be suitable for a non-Beta release...
     * [ ] README: Add sizzle video showing how to download various sites
         * ⎋ See the "Sizzle Video Script (Draft)" section in "TODO-2021.txt" on Cathode.
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
-* [ ] Automated test coverage for core functions ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
-* [ ] Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] (?) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
-* [ ] (?) Consider alter default project extension to be shorter. Is currently .crystalproj. Suggest .crystal.
+* [ ] Document .crystalproj package format, and anything else that a digital archivist would care about
 
-Nice to have:
+Legal:
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [ ] Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
+
+Quality (recommended):
+* [ ] Automated test coverage for core functions ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
+* [ ] (??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
+    * Enables updates to be distributed to those who have downloaded Crystal and continue to use it.
+
+Bonus: 👈 (candidate to roll into earlier releases incrementally)
 * [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.
     * (Huck agrees.)
 * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
 
-Also recommended:
-* [ ] Alter items in entity tree to have distinct icons to explain themselves.
-  (And finalize v1.0 of the visual language.) [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
-
-### v1.4.0+ (Speculative)
+### v1.5.0+ (Speculative)
 
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 

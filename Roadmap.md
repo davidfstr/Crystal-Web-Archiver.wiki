@@ -2,7 +2,7 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v1.3.0 Beta
 
-* [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite).
+* [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite). [(#41)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41)
     * Does round out final piece of end-to-end preservation lifecycle: capture, retain, & **share**
     * Does enable removing real xkcd from quickstart instructions. (See next bullet.)
 * [ ] Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.

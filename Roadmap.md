@@ -7,6 +7,10 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
 
+Installation Streamline:
+* [ ] CLI: Support installation via pipx ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
+* [ ] (?) Linux: Support installation via .deb and .rpm packages as appropriate.
+
 UI Stabilize:
 * [ ] Alter items in entity tree to have distinct icons to explain themselves.
   [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
@@ -43,7 +47,6 @@ Any of the following items individually are major enough to warrant a release on
 
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
 * [ ] Support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
-* [ ] Official Linux support. Via .deb and .rpm packages as appropriate.
 
 ---
 

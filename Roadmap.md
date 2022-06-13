@@ -1,6 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.2 Beta - Improve compatibility with JS-heavy & other complex sites
+### v1.3 Beta - Improve compatibility with JS-heavy & other complex sites
 
 * [x] Rewrites absolute URLs in JSON (API) responses ([#48](https://github.com/davidfstr/Crystal-Web-Archiver/issues/48))
 * [ ] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49))

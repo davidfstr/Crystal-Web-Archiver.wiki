@@ -86,6 +86,8 @@ Separate from the release of Crystal itself:
 
 * [ ] Distributed web crawling: Separate out crawling logic such that a centralized "orchestrator" can direct a remote fleet of "crawlers" to quickly capture a large domain that is scheduled to fall off the public internet soon (ex: Geocities, DeviantArt Portfolios, etc).
 
+---
+
 ### vFuture Misc
 
 * [ ] Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.

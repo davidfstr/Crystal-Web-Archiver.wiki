@@ -54,7 +54,9 @@ Any of the following items individually are major enough to warrant a release on
 
 ---
 
-### vFuture+0 Commercial - Export/distribution of downloaded sites, as an advanced contribution-required feature
+### vFuture+0 Commercial - Export/distribution of downloaded sites
+
+...as an advanced contribution-required feature
 
 * [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite). [(#41)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41)
     * Does round out final piece of end-to-end preservation lifecycle: capture, retain, & **share**
@@ -78,7 +80,9 @@ Separate from the release of Crystal itself:
         * -> transsexual.daarchive.net
         * -> kamishibai.daarchive.net
 
-### vFuture+1 Commerical - Support distributed crawling, as an advanced contribution-required feature
+### vFuture+1 Commerical - Support distributed crawling
+
+...as an advanced contribution-required feature
 
 * [ ] Distributed web crawling: Separate out crawling logic such that a centralized "orchestrator" can direct a remote fleet of "crawlers" to quickly capture a large domain that is scheduled to fall off the public internet soon (ex: Geocities, DeviantArt Portfolios, etc).
 

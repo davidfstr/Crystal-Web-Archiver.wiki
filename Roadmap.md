@@ -30,6 +30,10 @@ Documentation & Marketing: ⭐ (most important component of a Final release)
 Legal:
 * [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
 * [ ] (?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
+    * Consider NOT inserting a Donation prompt now, in favor of:
+        * In the About Box, mention ability to contribute:
+            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
+        * When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
 
 Quality (recommended):
 * [ ] Automated test coverage for core functions ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))

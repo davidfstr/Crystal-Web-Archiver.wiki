@@ -2,8 +2,11 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v1.3 Beta - Improve compatibility with JS-heavy & other complex sites
 
+In particular allow download & serve of: https://newsletter.pragmaticengineer.com/
+
 * [x] Rewrites absolute URLs in JSON (API) responses ([#48](https://github.com/davidfstr/Crystal-Web-Archiver/issues/48))
-* [ ] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49))
+* [x] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49))
+* [ ] Fix intermittent Segmentation Faults in wx during normal downloading & serving of projects ([#52](https://github.com/davidfstr/Crystal-Web-Archiver/issues/52))
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
 

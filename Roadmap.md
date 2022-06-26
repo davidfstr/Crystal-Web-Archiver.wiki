@@ -11,9 +11,9 @@ In particular allow download & serve of: https://newsletter.pragmaticengineer.co
 Create & extend the ability to open projects as `--readonly`: **(releaseworthy)**
 
 * [x] Auto-enter `--readonly` mode when project's `database.sqlite` is read-only
-* [ ] Auto-enter `--readonly` mode when project's `*.crystalproj` is read-only, especially in macOS ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
+* [x] Auto-enter `--readonly` mode when project's `*.crystalproj` is read-only, especially in macOS ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
 * –––
-* [ ] Make it possible to open old projects using `--readonly` without needing to migrate their database schema ([#53](https://github.com/davidfstr/Crystal-Web-Archiver/issues/53))
+* [x] Make it possible to open old projects using `--readonly` without needing to migrate their database schema ([#53](https://github.com/davidfstr/Crystal-Web-Archiver/issues/53))
 * –––
 * [x] CLI: Allow entering `--readonly` mode
 * [x] CLI: Alter behavior when in `--readonly` mode:
@@ -25,7 +25,7 @@ Create & extend the ability to open projects as `--readonly`: **(releaseworthy)*
     * [ ] Attempting to download via the "Download" button will present an error dialog rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
     * [ ] Attempting to download via expanding a node in the tree will show a single child error node rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
 * –––
-* [ ] Document the "readonly" mode in general, perhaps in the [Wiki](https://github.com/davidfstr/Crystal-Web-Archiver/wiki):
+* [x] Document the "readonly" mode in general, perhaps in the [Wiki](https://github.com/davidfstr/Crystal-Web-Archiver/wiki):
     * What is it?
     * How does Crystal behave differently while in this mode?
     * How do I request this mode explicitly?

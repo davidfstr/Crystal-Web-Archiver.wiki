@@ -10,7 +10,30 @@ In particular allow download & serve of: https://newsletter.pragmaticengineer.co
 
 Create & extend the ability to open projects as `--readonly`:
 
-* [ ] Allow projects to be marked as read-only by setting the Locked attribute in macOS Finder ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
+* [x] Auto-enter `--readonly` mode when project's `database.sqlite` is read-only
+* [ ] Auto-enter `--readonly` mode when project's `*.crystalproj` is read-only, especially in macOS ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
+* –––
+* [x] CLI: Allow entering `--readonly` mode
+* [x] CLI: Alter behavior when in `--readonly` mode:
+    * Write operations will raise a ProjectReadOnlyError automatically.
+* –––
+* [ ] GUI: Allow entering `--readonly` mode ([#55](https://github.com/davidfstr/Crystal-Web-Archiver/issues/55))
+* GUI: Alter behavior when in `--readonly` mode:
+    * [ ] Display lock (🔒) icon somewhere in the main project window
+    * [ ] Attempting to download via the "Download" button will present an error dialog rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
+    * [ ] Attempting to download via expanding a node in the tree will show a single child error node rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
+* –––
+* [ ] Document the "readonly" mode in general, perhaps in the [Wiki](https://github.com/davidfstr/Crystal-Web-Archiver/wiki):
+    * What is it?
+    * How does Crystal behave differently while in this mode?
+    * How do I request this mode explicitly?
+        * ...when opening a project
+            * ...through the GUI
+            * ...through the CLI
+        * ...by default for a particular project
+            * ...by setting the Locked/Read Only attribute on macOS/Windows
+    * Under what circumstances does Crystal automatically enter this mode?
+        * How do I know when this has happened, expecially in the GUI?
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
 

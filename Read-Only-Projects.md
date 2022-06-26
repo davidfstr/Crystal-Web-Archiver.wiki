@@ -2,7 +2,7 @@ A `*.crystalproj` project in Crystal can sometimes be opened in a **read-only mo
 
 ### How does a read-only project behave differently?
 
-Crystal will never attempt to modify a read-only project. Any attempt to download new URLs or perform other modifications to a read-only project will fail with an error message (in the GUI) or with a `ProjectReadOnlyError` (in the CLI shell). Additionally no new URLs will be dynamically downloaded while browsing the served URLs in a read-only project.
+Crystal will never attempt to modify a read-only project. Any attempt to download new URLs or perform other modifications to a read-only project will fail with an error message (in the GUI) or with a `ProjectReadOnlyError` (in the CLI shell). Additionally no newly-discovered URLs will be dynamically downloaded while browsing the served URLs in a read-only project.
 
 ### Why might I want to force a project to be opened as read-only, and how do I do that?
 

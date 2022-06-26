@@ -6,7 +6,11 @@ In particular allow download & serve of: https://newsletter.pragmaticengineer.co
 
 * [x] Rewrites absolute URLs in JSON (API) responses ([#48](https://github.com/davidfstr/Crystal-Web-Archiver/issues/48))
 * [x] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49))
-* [ ] Fix intermittent Segmentation Faults in wx during normal downloading & serving of projects ([#52](https://github.com/davidfstr/Crystal-Web-Archiver/issues/52))
+* [x] Fix intermittent Segmentation Faults in wx during normal downloading & serving of projects ([#52](https://github.com/davidfstr/Crystal-Web-Archiver/issues/52))
+
+Create & extend the ability to open projects as `--readonly`:
+
+* [ ] Allow projects to be marked as read-only by setting the Locked attribute in macOS Finder ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
 

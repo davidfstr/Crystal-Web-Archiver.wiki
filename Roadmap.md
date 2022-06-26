@@ -13,6 +13,8 @@ Create & extend the ability to open projects as `--readonly`: **(releaseworthy)*
 * [x] Auto-enter `--readonly` mode when project's `database.sqlite` is read-only
 * [ ] Auto-enter `--readonly` mode when project's `*.crystalproj` is read-only, especially in macOS ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))
 * –––
+* [ ] Make it possible to open old projects using `--readonly` without needing to migrate their database schema ([#53](https://github.com/davidfstr/Crystal-Web-Archiver/issues/53))
+* –––
 * [x] CLI: Allow entering `--readonly` mode
 * [x] CLI: Alter behavior when in `--readonly` mode:
     * Write operations will raise a ProjectReadOnlyError automatically.

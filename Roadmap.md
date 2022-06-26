@@ -5,10 +5,10 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 In particular allow download & serve of: https://newsletter.pragmaticengineer.com/
 
 * [x] Rewrites absolute URLs in JSON (API) responses ([#48](https://github.com/davidfstr/Crystal-Web-Archiver/issues/48))
-* [x] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49))
+* [x] Support cookie-based authentication ([#49](https://github.com/davidfstr/Crystal-Web-Archiver/issues/49)) **(releaseworthy)**
 * [x] Fix intermittent Segmentation Faults in wx during normal downloading & serving of projects ([#52](https://github.com/davidfstr/Crystal-Web-Archiver/issues/52))
 
-Create & extend the ability to open projects as `--readonly`:
+Create & extend the ability to open projects as `--readonly`: **(releaseworthy)**
 
 * [x] Auto-enter `--readonly` mode when project's `database.sqlite` is read-only
 * [ ] Auto-enter `--readonly` mode when project's `*.crystalproj` is read-only, especially in macOS ([#59](https://github.com/davidfstr/Crystal-Web-Archiver/issues/59))

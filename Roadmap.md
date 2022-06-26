@@ -82,7 +82,9 @@ Bonus: 👈 (candidate to roll into earlier releases incrementally)
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
-* [ ] Support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
+* [ ] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
+    * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
+      with an authenticated cookie header if available.
 
 ---
 
@@ -96,9 +98,10 @@ Any of the following items individually are major enough to warrant a release on
 
 Separate from the release of Crystal itself:
 * [ ] Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:
-    * [ ] TMFFA -> tmffa.daarchive.net
-    * [ ] PFRI (PRFFA) -> rakhal.daarchive.net
-    * [ ] (?) Apple Support Area -> ???.daarchive.net
+    * [ ] TMFFA -> tmffa.daarchive.net [(#60)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/60)
+    * [ ] PRFI -> rakhal.daarchive.net [(#61)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/61)
+    * [ ] (??) Apple Support Area -> ???.daarchive.net
+        * ⚖️ Has special legal considerations: Would Apple disapprove of distributing the old files from this area?
     * –––
     * [ ] xkcd -> xkcd.daarchive.net
         * 🎗 Needs special robots.txt to prevent indexing, because original site still online

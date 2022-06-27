@@ -21,7 +21,10 @@ Create & extend the ability to open projects as `--readonly`: **(releaseworthy)*
 * –––
 * [ ] GUI: Allow entering `--readonly` mode ([#55](https://github.com/davidfstr/Crystal-Web-Archiver/issues/55))
 * GUI: Alter behavior when in `--readonly` mode:
+    * [ ] Attempting to create a new project in `--readonly` mode should immediately fail with an error dialog
+    * –––
     * [ ] Display lock (🔒) icon somewhere in the main project window
+    * –––
     * [ ] Attempting to download via the "Download" button will present an error dialog rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
     * [ ] Attempting to download via expanding a node in the tree will show a single child error node rather than [failing silently](https://github.com/davidfstr/Crystal-Web-Archiver/issues/54)
 * –––

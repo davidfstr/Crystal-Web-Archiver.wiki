@@ -19,9 +19,9 @@ Create & extend the ability to open projects as `--readonly`: **(releaseworthy)*
 * [x] CLI: Alter behavior when in `--readonly` mode:
     * Write operations will raise a ProjectReadOnlyError automatically.
 * –––
-* [ ] GUI: Allow entering `--readonly` mode ([#55](https://github.com/davidfstr/Crystal-Web-Archiver/issues/55))
+* [x] GUI: Allow entering `--readonly` mode ([#55](https://github.com/davidfstr/Crystal-Web-Archiver/issues/55))
 * GUI: Alter behavior when in `--readonly` mode:
-    * [ ] Attempting to create a new project in `--readonly` mode should immediately fail with an error dialog
+    * [x] Attempting to create a new project in `--readonly` mode should immediately fail with an error dialog
     * –––
     * [ ] Display lock (🔒) icon somewhere in the main project window
     * –––

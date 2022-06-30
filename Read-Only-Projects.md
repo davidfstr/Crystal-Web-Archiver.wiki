@@ -8,7 +8,15 @@ Crystal will never attempt to modify a read-only project. Any attempt to downloa
 
 It is useful to force a project to be read-only if you finish downloading a site to it and you don't want to accidentally modify the project further in the future.
 
-To force a project to open as read-only:
+To open a project as read-only temporarily:
+
+* When opening a project in the GUI, check the "Open as read only" checkbox:
+
+<img width="434" alt="Screen Shot 2022-06-30 at 7 20 27 AM" src="https://user-images.githubusercontent.com/764688/176701423-b415ac4f-b2bf-4ec8-b63f-c6076fe18a41.png">
+
+* When opening a project in the CLI, use the `--readonly` option.
+
+To force a particular project to always open as read-only:
 
 * On macOS, right-click the `*.crystalproj` file in Finder and choose Get Info. A file info popup will appear. Check the "Locked" checkbox in the popup. Close the popup.
 
@@ -22,8 +30,8 @@ To force a project to open as read-only:
 
 A project is opened as read-only iff:
 
-* the user requests it by providing the `--readonly` option when running Crystal from the command-line,
 * the user requests it by checking the "Open as read only" checkbox when opening a project in the GUI,
+* the user requests it by providing the `--readonly` option when running Crystal from the command-line,
 * its `*.crystalproj` package is marked as Locked in macOS Finder,
 * its `*.crystalproj/database.sqlite` file is marked as Locked in macOS Finder or as Read Only in Windows, or
 * it resides on a read-only volume (such as a DVD, CD, or other optical disc).

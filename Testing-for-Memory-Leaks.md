@@ -8,11 +8,19 @@ Here, I'll outline a general strategy of:
 
 ## Get an interactive Python interpreter running inside the Crystal process
 
+### Method 0: Launch Crystal with interpreter using `--shell`
+
+Just use Crystal's built-in [shell](https://github.com/davidfstr/Crystal-Web-Archiver/wiki/Shell):
+
+```
+python src/main.py --shell
+```
+
 ### Method 1: Alter source of Python program to add interpreter
 
 In `src/main.py` just before `# Run GUI` add the lines:
 
-```
+```python
 import code, threading; threading.Thread(target=code.interact).start()
 ```
 

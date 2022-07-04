@@ -71,14 +71,18 @@ Legal:
         * When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
 
 Quality (recommended):
-* [ ] Automated test coverage for core functions ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
+* Automated test coverage:
+    * [ ] Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
+    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
+    * [ ] Continuous integration, likely via GitHub Actions
 * [ ] (??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
     * Enables updates to be distributed to those who have downloaded Crystal and continue to use it.
 
 Bonus: 👈 (candidate to roll into earlier releases incrementally)
-* [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.
-    * (Huck agrees.)
-* [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
+* Per-request delay enhancements:
+    * [ ] Alter fixed 1-second delay between requests to include random jitter of 200ms or so.
+        * (Huck agrees.)
+    * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
 
 ### v2.1+ (Speculative)
 

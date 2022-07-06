@@ -1,6 +1,6 @@
 Crystal can be launched with an interactive Python shell. This allows you to perform advanced manipulations on a project manually, and to manipulate projects with automated scripts.
 
-Tell Crystal to open a shell by passing the `--shell` CLI option:
+Tell Crystal to open a shell by passing the `--shell` [CLI](Command%20Line%20Interface) option:
 
 ```console
 $ python3 src/main.py --shell

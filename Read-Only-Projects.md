@@ -31,7 +31,7 @@ To force a particular project to always open as read-only:
 A project is opened as read-only iff:
 
 * the user requests it by checking the "Open as read only" checkbox when opening a project in the GUI,
-* the user requests it by providing the `--readonly` option when running Crystal from the [command-line](wiki/Command%20Line%20Interface),
+* the user requests it by providing the `--readonly` option when running Crystal from the [command-line](Command%20Line%20Interface),
 * its `*.crystalproj` package is marked as Locked in macOS Finder,
 * its `*.crystalproj/database.sqlite` file is marked as Locked in macOS Finder or as Read Only in Windows, or
 * it resides on a read-only volume (such as a DVD, CD, or other optical disc).

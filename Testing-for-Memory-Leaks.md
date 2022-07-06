@@ -13,7 +13,7 @@ Here, I'll outline a general strategy of:
 Just use Crystal's built-in [shell](https://github.com/davidfstr/Crystal-Web-Archiver/wiki/Shell):
 
 ```
-python src/main.py --shell
+poetry run python src/main.py --shell
 ```
 
 ### Method 1: Alter source of Python program to add interpreter

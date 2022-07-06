@@ -1,5 +1,7 @@
 The Crystal program is normally started by opening it from macOS Finder or Windows Explorer. However you can also run it from macOS Terminal or Windows Command Prompt. This can be useful to control Crystal from automated scripts (via the `--shell` option) or to use features that are only available on the command line (like `--cookie`).
 
+# Accessing the CLI
+
 ## Source
 
 The most straightforward way to access the command line interface is to do so when building Crystal from source:
@@ -40,7 +42,7 @@ For example if Crystal is installed at `C:\Program Files (x86)\Crystal Web Archi
 
 Then when you open "Crystal Web Archiver.exe" it will launch, print the [usage information](#usage) to the Windows log files `stdout.txt` and `stderr.txt` at `C:\Users\davidf\AppData\Local\DaFoster\Crystal Web Archiver\Logs`, and exit.
 
-## Usage
+# Usage
 
 ```
 usage: main.py [-h] [--shell] [--serve] [--cookie COOKIE] [--readonly] [--test] [filepath]

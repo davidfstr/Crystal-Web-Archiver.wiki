@@ -74,7 +74,7 @@ Quality (recommended):
 * Automated test coverage:
     * [ ] Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
     * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
-    * [ ] Continuous integration, likely via GitHub Actions
+    * [x] Continuous integration, likely via GitHub Actions
 * [ ] (??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
     * Enables updates to be distributed to those who have downloaded Crystal and continue to use it.
 

@@ -17,10 +17,11 @@ Repeat forever:
     * Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).
     * Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
       a simple web page like https://xkcd.com/ .
-    * Create a new Release on GitHub, with the same description as in the release notes,
+    * Draft a new Release on GitHub, with the same description as in the release notes,
       and upload the related binaries.
     * Update the README to point to the latest binaries.
     * Tag the Git commit as `v#.#.#` for the version.
+    * Publish the new Release on GitHub
     * FUTURE: Upload to PyPI.
     * Announce the release via blog post, Twitter, etc if desired.
 

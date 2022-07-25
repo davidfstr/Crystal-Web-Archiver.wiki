@@ -31,7 +31,7 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
     * 👉 Has to be done _last_ in the release!
 * [ ] Ensure does run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
 
-### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
+### v2.0 Final - Stable UI. Great documentation. Welcome developer-contributors.
 
 UI Stabilize:
 * [ ] Redesign main window in general...
@@ -65,7 +65,23 @@ Bonus: 👈 (candidate to roll into earlier releases incrementally)
         * (Huck agrees.)
     * [ ] Consider allow per-request delay to be *increased* from the default or otherwise restricting bandwidth usage *more* than the default.
 
-### v2.1+ (Speculative)
+### v2.1 - Welcome end users
+
+Easy to run on Mac, from Mac App Store:
+* [ ] Add standard Mac application menus; Fix Command-H to hide app ([#25](https://github.com/davidfstr/Crystal-Web-Archiver/issues/25))
+* [ ] Fix: Cannot open Crystal on macOS 11 by default, without overriding security settings ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
+    * 💰 Requires an Apple Developer ID certificate ($99/year)
+* [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
+
+Easy to run on Windows, from Windows App Store:
+* ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
+* [ ] Build/submit .exe for Windows App Store
+
+Easy to run on Linux, from local package managers:
+* [ ] Identify with distributions and package managers to support. Ubuntu/Debian? Fedora?
+* ... (investigate what steps need to be taken for each Linux package manager)
+
+### v2.2+ (Speculative)
 
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 

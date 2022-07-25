@@ -40,6 +40,8 @@ UI Stabilize:
   [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
 * [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
     * ...and expand the "Preview Members" section of the Add Group dialog by default.
+* [ ] Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
+* [ ] Encourage use of Default URL Prefix when adding root URL [(#46)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46)
 
 Documentation & Marketing: ⭐ (most important component of a Final release)
 * [ ] Improve documentation to be suitable for a non-Beta release...

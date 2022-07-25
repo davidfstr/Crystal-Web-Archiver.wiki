@@ -35,9 +35,10 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
 * [ ] Support run via `python3 -m crystal`
     * Move `main.py` to `crystal/__main__.py`
     * Recommend retain deprecated redirect of `main.py` to that new file
+* [ ] Define ["console script entry point" in Poetry](https://python-poetry.org/docs/pyproject/#scripts) so that [pipx](https://pypa.github.io/pipx/) knows how to launch Crystal
 * [ ] Publish to PyPI
     * 👉 Has to be done _last_ in the release!
-* [ ] Ensure does run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
+* [ ] Ensure does actually run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 

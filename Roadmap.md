@@ -1,10 +1,37 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
+### v1.4.0b - Can redownload URLs with fresher versions, and extend existing projects in general
 
-Installation Streamline:
-* [ ] CLI: Support installation via pipx ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
-* [ ] (?) Linux: Support installation via .deb and .rpm packages as appropriate.
+* [▶︎] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
+    * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
+      with an authenticated cookie header if available.
+
+### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
+
+Legal:
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [ ] Provide way for early adopters to contribute to development financially:
+    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
+    * Consider NOT inserting a Donation prompt now, in favor of:
+        * [ ] Create personal GitHub Sponsor page for myself
+        * [ ] In the About Box, mention ability to contribute:
+            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
+        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
+
+Basic Linux Support:
+* [ ] Try run Crystal on Linux VM (from the CLI). Fix any major issues.
+* [ ] Add a Linux CI job.
+* DO NOT: Attempt to build a Linux binary
+
+Support install from Terminal (macOS) or Command Prompt (Windows):
+* [ ] Support run via `python3 -m crystal`
+    * Move `main.py` to `crystal/__main__.py`
+    * Recommend retain deprecated redirect of `main.py` to that new file
+* [ ] Publish to PyPI
+    * 👉 Has to be done _last_ in the release!
+* [ ] Ensure does run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
+
+### v2.0 Final - Stable UI. Great documentation. Welcome end users & developer-contributors.
 
 UI Stabilize:
 * [ ] Redesign main window in general...
@@ -22,20 +49,12 @@ Documentation & Marketing: ⭐ (most important component of a Final release)
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
 * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about
 
-Legal:
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] (?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-    * Consider NOT inserting a Donation prompt now, in favor of:
-        * In the About Box, mention ability to contribute:
-            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
-        * When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
-
 Quality (recommended):
 * Automated test coverage:
-    * [ ] Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
+    * [▶︎] Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
     * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
     * [x] Continuous integration, likely via GitHub Actions
-* [ ] (??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))
+* [x] <s>(??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))</s>
     * Enables updates to be distributed to those who have downloaded Crystal and continue to use it.
 
 Bonus: 👈 (candidate to roll into earlier releases incrementally)
@@ -49,9 +68,6 @@ Bonus: 👈 (candidate to roll into earlier releases incrementally)
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
-* [ ] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
-    * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
-      with an authenticated cookie header if available.
 
 ---
 
@@ -96,3 +112,6 @@ Separate from the release of Crystal itself:
     * Does reduce bandwidth load on real xkcd.
     * Does prevent instructions from breaking.
     * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
+
+Installation Streamline:
+* [ ] (?) Linux: Support installation via .deb and .rpm packages as appropriate.

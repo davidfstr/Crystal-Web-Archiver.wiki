@@ -113,5 +113,5 @@ Separate from the release of Crystal itself:
     * Does prevent instructions from breaking.
     * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
 
-Installation Streamline:
+Enhanced Linux Support:
 * [ ] (?) Linux: Support installation via .deb and .rpm packages as appropriate.

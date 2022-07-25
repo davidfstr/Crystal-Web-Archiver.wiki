@@ -31,7 +31,7 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
     * 👉 Has to be done _last_ in the release!
 * [ ] Ensure does run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
 
-### v2.0 Final - Stable UI. Great documentation. Welcome developer-contributors.
+### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 
 UI Stabilize:
 * [ ] Redesign main window in general...

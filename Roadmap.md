@@ -6,6 +6,14 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
     * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
       with an authenticated cookie header if available.
 
+Quality:
+* Automated test coverage:
+    * [x] Continuous integration, likely via GitHub Actions
+    * Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
+        * [x] test_can_download_and_serve_a_static_site
+        * [ ] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
+    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
+
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 
 Legal:
@@ -50,14 +58,6 @@ Documentation & Marketing: ⭐ (most important component of a Final release)
         * ⎋ See the "Sizzle Video Script (Draft)" section in "TODO-2021.txt" on Cathode.
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
 * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about
-
-Quality (recommended):
-* Automated test coverage:
-    * [▶︎] Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
-    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
-    * [x] Continuous integration, likely via GitHub Actions
-* [x] <s>(??) Auto-updater for native binaries ([#17](https://github.com/davidfstr/Crystal-Web-Archiver/issues/17))</s>
-    * Enables updates to be distributed to those who have downloaded Crystal and continue to use it.
 
 Bonus: 👈 (candidate to roll into earlier releases incrementally)
 * Per-request delay enhancements:

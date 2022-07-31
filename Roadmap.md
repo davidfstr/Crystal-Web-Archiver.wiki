@@ -11,7 +11,12 @@ Quality:
     * [x] Continuous integration, likely via GitHub Actions
     * Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
         * [x] test_can_download_and_serve_a_static_site
-        * [ ] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
+        * [x] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
+        * ––
+        * [ ] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
+            * [ ] Alter existing tests to use Crystal-served test data rather than relying on real website (which will eventually change!)
+            * [ ] Write this new test to use (the fixed version of?) the Bongo cat website
+    * –– ▼ 🏆
     * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
 
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.

@@ -12,7 +12,7 @@ Quality:
     * Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
         * [x] test_can_download_and_serve_a_static_site
         * [x] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
-        * [ ] **Investigate & fix macOS CI test runs to be reliable**
+        * [x] Investigate & fix macOS CI test runs to be reliable
         * ––
         * [ ] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
             * [ ] Alter existing tests to use Crystal-served test data rather than relying on real website (which will eventually change!)

@@ -13,12 +13,6 @@ Quality:
         * [x] test_can_download_and_serve_a_static_site
         * [x] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
         * [x] Investigate & fix macOS CI test runs to be reliable
-        * ––
-        * [ ] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
-            * [ ] Alter existing tests to use Crystal-served test data rather than relying on real website (which will eventually change!)
-            * [ ] Write this new test to use (the fixed version of?) the Bongo cat website
-    * –– ▼ 🏆
-    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
 
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 
@@ -45,6 +39,13 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
 * [ ] Publish to PyPI
     * 👉 Has to be done _last_ in the release!
 * [ ] Ensure does actually run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
+
+Quality:
+* Automated test coverage of core workflows:
+    * [ ] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
+        * Write this new test to use (the fixed version of?) the Bongo cat website
+    * –– ▼ 🏆
+    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 

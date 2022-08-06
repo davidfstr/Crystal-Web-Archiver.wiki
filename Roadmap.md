@@ -7,6 +7,8 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
       with an authenticated cookie header if available.
     * [x] Support `--stale-before` CLI option
     * [ ] README: Document how to use `--stale-before` CLI option to redownload a newer version of a website (ex: The Pragmatic Engineer)
+    * –––
+    * [ ] Support *efficient* retrieval and storage of updated resource revisions ([#67](https://github.com/davidfstr/Crystal-Web-Archiver/issues/67))
 
 Quality:
 * Automated test coverage:

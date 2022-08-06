@@ -5,6 +5,8 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 * [▶︎] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
     * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
       with an authenticated cookie header if available.
+    * [x] Support `--stale-before` CLI option
+    * [ ] README: Document how to use `--stale-before` CLI option to redownload a newer version of a website (ex: The Pragmatic Engineer)
 
 Quality:
 * Automated test coverage:
@@ -13,6 +15,7 @@ Quality:
         * [x] test_can_download_and_serve_a_static_site
         * [x] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
         * [x] Investigate & fix macOS CI test runs to be reliable
+    * 🛑 No more concerted quality improvements this release. A lot of time has already been spent here.
 
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 

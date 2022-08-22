@@ -24,6 +24,11 @@ Quality:
         * [x] Investigate & fix macOS CI test runs to be reliable
     * 🛑 No more concerted quality improvements this release. A lot of time has already been spent here.
 
+### vNext Special Items
+
+* Finish downloading animeworld.com:
+    * [ ] Send Referer HTTP header while downloading, so that can download resources from sites that authenticate by Referer
+
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 
 Legal:

@@ -2,11 +2,16 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v1.4.0b - Can redownload URLs with fresher versions, and extend existing projects in general
 
-* [▶︎] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
+* [ok] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
     * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
       with an authenticated cookie header if available.
     * [x] Support `--stale-before` CLI option
-    * [ ] README: Document how to use `--stale-before` CLI option to redownload a newer version of a website (ex: The Pragmatic Engineer)
+    * [x] <s>README: Document how to use `--stale-before` CLI option to redownload a newer version of a website (ex: The Pragmatic Engineer)</s>
+        * No. The workflow this implies (["Manual workflow v1"](https://github.com/davidfstr/Crystal-Web-Archiver/issues/80)) is problematic:
+            * It requires hard-switching a project into a "redownload everything" mode. Clumsy. Heavy-handed.
+            * It requires site-specific knowledge (of _individual_ URLs that are expected to expire).
+            * It requires _manually_ tracking which new URL group members were discovered (perhaps via shell inspection) so that only the "undownloaded" are manually _individually_ downloaded. Error prone. Labor intensive.
+        * Wait until a _sensible_ workflow is implemented before writing a tutorial.
     * –––
     * [x] Support *efficient* retrieval and storage of updated resource revisions ([#67](https://github.com/davidfstr/Crystal-Web-Archiver/issues/67))
 

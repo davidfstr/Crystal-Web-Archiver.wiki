@@ -1,33 +1,10 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.4.0b - Can redownload URLs with fresher versions, and extend existing projects in general
-
-* [ok] Better-support multiple resource revisions, allowing multiple versions of a site to be crawled over time.
-    * 💬 We already support multiple resource revisions in general, preferring the most-recently crawled version
-      with an authenticated cookie header if available.
-    * [x] Support `--stale-before` CLI option
-    * [x] <s>README: Document how to use `--stale-before` CLI option to redownload a newer version of a website (ex: The Pragmatic Engineer)</s>
-        * No. The workflow this implies (["Manual workflow v1"](https://github.com/davidfstr/Crystal-Web-Archiver/issues/80)) is problematic:
-            * It requires hard-switching a project into a "redownload everything" mode. Clumsy. Heavy-handed.
-            * It requires site-specific knowledge (of _individual_ URLs that are expected to expire).
-            * It requires _manually_ tracking which new URL group members were discovered (perhaps via shell inspection) so that only the "undownloaded" are manually _individually_ downloaded. Error prone. Labor intensive.
-        * Wait until a _sensible_ workflow is implemented before writing a tutorial.
-    * –––
-    * [x] Support *efficient* retrieval and storage of updated resource revisions ([#67](https://github.com/davidfstr/Crystal-Web-Archiver/issues/67))
-
-Quality:
-* Automated test coverage:
-    * [x] Continuous integration, likely via GitHub Actions
-    * Test: UI: All core functions (Download, Serve) ([#24](https://github.com/davidfstr/Crystal-Web-Archiver/issues/24))
-        * [x] test_can_download_and_serve_a_static_site
-        * [x] test_can_download_and_serve_a_site_requiring_dynamic_url_discovery
-        * [x] Investigate & fix macOS CI test runs to be reliable
-    * 🛑 No more concerted quality improvements this release. A lot of time has already been spent here.
-
 ### vNext Special Items
 
 * Finish downloading animeworld.com:
     * [ ] Send Referer HTTP header while downloading, so that can download resources from sites that authenticate by Referer
+    * ... (Discover & fix any other issues as necessary)
 
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 

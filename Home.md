@@ -12,6 +12,7 @@ Welcome to the Crystal Web Archiver wiki!
     * [[Shell]]
 
 **Developer Guides:**
+* [[Architecture]]
 * [[Contributor Workflows]]
     * [How to File a Bug / How to Request a Feature](https://github.com/davidfstr/Crystal-Web-Archiver#contributing-)
     * [How to Run Tests](https://github.com/davidfstr/Crystal-Web-Archiver#contributing-)

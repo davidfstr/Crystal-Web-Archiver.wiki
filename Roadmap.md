@@ -1,22 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### vNext Special Items
-
-* Finish downloading animeworld.com:
-    * [ ] Send Referer HTTP header while downloading, so that can download resources from sites that authenticate by Referer
-    * ... (Discover & fix any other issues as necessary)
-
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
-
-Legal:
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] Provide way for early adopters to contribute to development financially:
-    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-    * Consider NOT inserting a Donation prompt now, in favor of:
-        * [ ] Create personal GitHub Sponsor page for myself
-        * [ ] In the About Box, mention ability to contribute:
-            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
-        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
 
 Basic Linux Support:
 * [ ] Try run Crystal on Linux VM (from the CLI). Fix any major issues.
@@ -38,6 +22,16 @@ Quality:
         * Write this new test to use (the fixed version of?) the Bongo cat website
     * –– ▼ 🏆
     * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
+
+Legal:
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [ ] Provide way for early adopters to contribute to development financially:
+    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
+    * Consider NOT inserting a Donation prompt now, in favor of:
+        * [ ] Create personal GitHub Sponsor page for myself
+        * [ ] In the About Box, mention ability to contribute:
+            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
+        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 

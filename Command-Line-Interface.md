@@ -15,7 +15,7 @@ poetry install
 Once Crystal is built, you can run the command line using:
 
 ```
-poetry run python3 src/main.py --help
+poetry run crystal --help
 ```
 
 You should then see [usage information](#usage).
@@ -45,7 +45,7 @@ Then when you open "Crystal Web Archiver.exe" it will launch, print the [usage i
 # Usage
 
 ```
-usage: main.py [-h] [--shell] [--serve] [--cookie COOKIE] [--readonly] [--test] [filepath]
+usage: crystal [-h] [--shell] [--serve] [--cookie COOKIE] [--readonly] [--test] [filepath]
 
 positional arguments:
   filepath         Optional. Path to a *.crystalproj to open.

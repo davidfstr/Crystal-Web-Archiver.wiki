@@ -3,7 +3,7 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 ### v1.5.0b - Easy to install/run from PyPI. Basic Linux support.
 
 Basic Linux Support:
-* [ ] Try run Crystal on Linux VM (from the CLI). Fix any major issues.
+* [x] Try run Crystal on Linux VM (from the CLI). Fix any major issues.
 * [ ] Add a Linux CI job.
 * DO NOT: Attempt to build a Linux binary
 

@@ -4,7 +4,8 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 Basic Linux Support:
 * [x] Try run Crystal on Linux VM (from the CLI). Fix any major issues.
-* [ ] Add a Linux CI job.
+* [x] Add a Linux CI job.
+* [ ] Add Linux install steps in README
 * DO NOT: Attempt to build a Linux binary
 
 Support install from Terminal (macOS) or Command Prompt (Windows):
@@ -12,7 +13,7 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
     * Move `main.py` to `crystal/__main__.py`
     * Recommend retain deprecated redirect of `main.py` to that new file
 * [x] Define ["console script entry point" in Poetry](https://python-poetry.org/docs/pyproject/#scripts) so that [pipx](https://pypa.github.io/pipx/) knows how to launch Crystal
-* [ ] Publish to PyPI
+* [ ] Publish to PyPI as "crystal-web" (because "crystal" is already taken)
     * 👉 Has to be done _last_ in the release!
 * [ ] Ensure does actually run via pipx on macOS and Windows (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
 

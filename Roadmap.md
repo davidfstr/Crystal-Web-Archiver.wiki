@@ -39,7 +39,7 @@ Legal:
 UI Stabilize:
 * [ ] Redesign main window in general...
   [(#39)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/39)
-* [ ] Alter items in entity tree to have distinct icons to explain themselves.
+* [x] Alter items in entity tree to have distinct icons to explain themselves.
   [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
 * [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
     * ...and expand the "Preview Members" section of the Add Group dialog by default.

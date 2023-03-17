@@ -18,6 +18,8 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
 * [ ] Ensure does actually run via pipx (after publish to PyPI) ([#43](https://github.com/davidfstr/Crystal-Web-Archiver/issues/43))
 
 Quality:
+* Fix major known issues with Shell:
+    * [ ] Shell hangs if UI exited before shell is exited ([#82](https://github.com/davidfstr/Crystal-Web-Archiver/issues/82))
 * Automated test coverage of core workflows:
     * [x] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
         * Write this new test to use (the fixed version of?) the Bongo cat website
@@ -37,13 +39,19 @@ Legal:
 ### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 
 UI Stabilize:
-* [ ] Redesign main window in general...
+* Redesign main window in general:
   [(#39)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/39)
-* [x] Alter items in entity tree to have distinct icons to explain themselves.
-  [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
-* [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
-    * ...and expand the "Preview Members" section of the Add Group dialog by default.
-* [ ] Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
+    * [x] Alter items in entity tree to have distinct icons to explain themselves.
+      [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
+    * [ ] Section headers
+    * [ ] "Edit" button
+    * [ ] Crystal branding
+* Improve "Add Root URL" and "Add Group" dialogs:
+    * [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
+    * [ ] Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
+    * [ ] Expand the "Preview Members" section of the Add Group dialog by default.
+    * [ ] Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text.
+    * [ ] Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/")
 * [ ] Encourage use of Default URL Prefix when adding root URL [(#46)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46)
 
 Documentation & Marketing: ⭐ (most important component of a Final release)

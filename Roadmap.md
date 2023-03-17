@@ -9,6 +9,7 @@ Basic Linux Support:
 * DO NOT: Attempt to build a Linux binary
     * Ubuntu/Debian ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
     * Red Hat/Fedora ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
+        * ...and add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
 Support install from Terminal (macOS) or Command Prompt (Windows):
 * [x] Support run via `python3 -m crystal`

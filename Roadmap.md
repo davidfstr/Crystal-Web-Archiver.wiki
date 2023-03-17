@@ -19,7 +19,7 @@ Support install from Terminal (macOS) or Command Prompt (Windows):
 
 Quality:
 * Automated test coverage of core workflows:
-    * [ ] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
+    * [x] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
         * Write this new test to use (the fixed version of?) the Bongo cat website
     * –– ▼ 🏆
     * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))

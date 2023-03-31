@@ -3,8 +3,8 @@ Crystal can be launched with an interactive Python shell. This allows you to per
 Tell Crystal to open a shell by passing the `--shell` [CLI](Command%20Line%20Interface) option:
 
 ```console
-$ poetry run crystal --shell
-Crystal 1.3.0b (Python 3.8.10)
+$ crystal --shell
+Crystal 1.5.0 (Python 3.8.10)
 Type "help" for more information.
 Variables "project" and "window" are available.
 Use exit() or Ctrl-D (i.e. EOF) to exit.

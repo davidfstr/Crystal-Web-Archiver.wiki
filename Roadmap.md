@@ -27,26 +27,21 @@ Quality:
     * [x] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
         * Write this new test to use (the fixed version of?) the Bongo cat website
 * Automated test coverage of other workflows: 🏆
+    * [x] Test: Shell ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
+    * [ ] Test: CLI ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
     * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
-    * [ ] Test: CLI (& Shell) ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
 
-Legal:
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] Provide way for early adopters to contribute to development financially:
-    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-    * Consider NOT inserting a Donation prompt now, in favor of:
-        * [ ] Create personal GitHub Sponsor page for myself
-        * [ ] In the About Box, mention ability to contribute:
-            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
-        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
+### v1.6.0 - Out of beta
+
+Documentation is correct:
+* Possible to complete all tutorials from README on all platforms (especially Windows)
+    * [ ] Support GUI console on (at least) Windows
 
 ### v2.0 Final - Stable UI. Great documentation. Welcome early adopters & developer-contributors.
 
 UI Stabilize:
 * Redesign main window in general:
   [(#39)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/39)
-    * [x] Alter items in entity tree to have distinct icons to explain themselves.
-      [(#35)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/35)
     * [ ] Section headers
     * [ ] "Edit" button
     * [ ] Crystal branding
@@ -60,11 +55,21 @@ UI Stabilize:
 
 Documentation & Marketing: ⭐ (most important component of a Final release)
 * [ ] Improve documentation to be suitable for a non-Beta release...
-    * [ ] Add tutorials!
+    * [x] Add tutorials!
     * [ ] README: Add sizzle video showing how to download various sites
         * ⎋ See the "Sizzle Video Script (Draft)" section in "TODO-2021.txt" on Cathode.
     * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
 * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about
+
+Legal:
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [ ] Provide way for early adopters to contribute to development financially:
+    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
+    * Consider NOT inserting a Donation prompt now, in favor of:
+        * [ ] Create personal GitHub Sponsor page for myself
+        * [ ] In the About Box, mention ability to contribute:
+            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
+        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
 
 Bonus: 👈 (candidate to roll into earlier releases incrementally)
 * Per-request delay enhancements:
@@ -74,19 +79,22 @@ Bonus: 👈 (candidate to roll into earlier releases incrementally)
 
 ### v2.1 - Welcome end users
 
-Easy to run on Mac, from Mac App Store:
-* [ ] Add standard Mac application menus; Fix Command-H to hide app ([#25](https://github.com/davidfstr/Crystal-Web-Archiver/issues/25))
-* [ ] Fix: Cannot open Crystal on macOS 11 by default, without overriding security settings ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
-    * 💰 Requires an Apple Developer ID certificate ($99/year)
-* [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
+Easy to run on Linux, from local package managers:
+* [x] Identify with distributions and package managers to support. Ubuntu/Debian? Fedora?
+* [ ] Build & submit .deb to Debian package repository
+* [ ] Build & submit .rpm to Fedora TBD
 
 Easy to run on Windows, from Windows App Store:
 * ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
 * [ ] Build/submit .exe for Windows App Store
 
-Easy to run on Linux, from local package managers:
-* [ ] Identify with distributions and package managers to support. Ubuntu/Debian? Fedora?
-* ... (investigate what steps need to be taken for each Linux package manager)
+Easy to run on Mac, for end users:
+* [ ] Add standard Mac application menus; Fix Command-H to hide app ([#25](https://github.com/davidfstr/Crystal-Web-Archiver/issues/25))
+* [ ] Fix: Cannot open Crystal on macOS 11 by default, without overriding security settings ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
+    * 💰 Requires an Apple Developer ID certificate ($99/year)
+
+Easy to run on Mac, from Mac App Store:
+* [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
 
 ### v2.2+ (Speculative)
 

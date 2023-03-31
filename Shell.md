@@ -4,7 +4,7 @@ Tell Crystal to open a shell by passing the `--shell` [CLI](Command%20Line%20Int
 
 ```console
 $ crystal --shell
-Crystal 1.5.0 (Python 3.8.10)
+Crystal 1.5.0b (Python 3.8.10)
 Type "help" for more information.
 Variables "project" and "window" are available.
 Use exit() or Ctrl-D (i.e. EOF) to exit.

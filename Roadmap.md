@@ -26,10 +26,10 @@ Quality:
 * Automated test coverage of core workflows:
     * [x] test_can_download_and_serve_a_site_requiring_dynamic_link_rewriting
         * Write this new test to use (the fixed version of?) the Bongo cat website
+    * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
 * Automated test coverage of other workflows: 🏆
     * [x] Test: Shell ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
     * [ ] Test: CLI ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
-    * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
 
 Release:
 * [ ] Can build binaries with fully automated process

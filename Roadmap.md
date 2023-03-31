@@ -31,6 +31,12 @@ Quality:
     * [ ] Test: CLI ([#64](https://github.com/davidfstr/Crystal-Web-Archiver/issues/64))
     * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
 
+Release:
+* [ ] Can build binaries with fully automated process
+    * [ ] Extend the existing "Test" workflow to export binaries, or adding a dedicated workflow to "Build"
+    * [ ] Create a self-hosted runner for each supported (old) operating system, in an isolated VM.
+          Ensure that taking these self-hosted runners offline does NOT block the regular "Test" workflow.
+
 ### v1.6.0 - Out of beta
 
 Documentation is correct:

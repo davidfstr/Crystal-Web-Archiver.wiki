@@ -20,7 +20,10 @@ Repeat forever:
     * Draft a new Release on GitHub, with the same description as in the release notes,
       and upload the related binaries.
     * Update the README to point to the latest binaries.
-    * Tag the Git commit as `v#.#.#` for the version.
+    * Tag the Git commit as `v#.#.#` for the version:
+        * `CRYSTAL_VERSION=$(python3 -c "import crystal; print(crystal.__version__)")`
+        * `git tag v$CRYSTAL_VERSION`
+        * `git push origin --tags`
     * Publish the new Release on GitHub
     * Upload to PyPI:
         * `PYPI_PASSWORD=...`

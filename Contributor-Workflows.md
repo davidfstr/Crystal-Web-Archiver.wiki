@@ -22,7 +22,10 @@ Repeat forever:
     * Update the README to point to the latest binaries.
     * Tag the Git commit as `v#.#.#` for the version.
     * Publish the new Release on GitHub
-    * FUTURE: Upload to PyPI.
+    * Upload to PyPI:
+        * `PYPI_PASSWORD=...`
+        * `poetry build`
+        * `poetry publish --username davidfstr --password $PYPI_PASSWORD`
     * Announce the release via blog post, Twitter, etc if desired.
 
 ### Maintainers

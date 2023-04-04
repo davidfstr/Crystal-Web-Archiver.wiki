@@ -3,8 +3,13 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 ### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
 
 Documentation is correct:
-* Possible to complete all tutorials from README on all platforms (especially Windows)
-    * [ ] Support GUI console on (at least) Windows
+* [ ] Logo appears correctly on PyPI ([#95](https://github.com/davidfstr/Crystal-Web-Archiver/issues/95))
+* Tutorials in README completable on all platforms:
+    * [ ] Support GUI console on (at least) Windows ([#44](https://github.com/davidfstr/Crystal-Web-Archiver/issues/44))
+* Install steps work on all platforms:
+    * [ ] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
+    * [ ] Fix pipx install on Linux to not take 10+ minutes
+        * See the "avoid a lengthy compile step" item elsewhere in this release
 
 Enhanced Linux Support:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
@@ -15,6 +20,15 @@ Enhanced Linux Support:
         * Build Linux binaries:
             * [ ] Ubuntu/Debian ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
             * [ ] Red Hat/Fedora ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
+
+Common error scenarios are handled better:
+* [ ] Add URL: Encourage use of Default URL Prefix when adding root URL
+    * Avoids various serving errors on more modern websites
+* [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
+* [ ] Edit: Support editing a URL or a Group's properties after creation
+    * Allows user to correct a mistake when defining an URL or Group
+* [ ] Download Group: Allow download of ResourceGroup that lacks a source ([#88](https://github.com/davidfstr/Crystal-Web-Archiver/issues/88))
+    * Allows user to use a Group as a mere grouping mechanism, as one would probably expect to be possible
 
 Quality:
 * Automated test coverage of core workflows:

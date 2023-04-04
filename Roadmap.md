@@ -3,7 +3,7 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 ### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
 
 Documentation is correct:
-* [ ] Logo appears correctly on PyPI ([#95](https://github.com/davidfstr/Crystal-Web-Archiver/issues/95))
+* [x] Logo appears correctly on PyPI ([#95](https://github.com/davidfstr/Crystal-Web-Archiver/issues/95))
 * Tutorials in README completable on all platforms:
     * [ ] Support GUI console on (at least) Windows ([#44](https://github.com/davidfstr/Crystal-Web-Archiver/issues/44))
 * Install steps work on all platforms:

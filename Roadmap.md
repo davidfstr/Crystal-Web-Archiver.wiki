@@ -9,8 +9,12 @@ Documentation is correct:
 Enhanced Linux Support:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 * Build a Linux binary OR find another way to avoid a lengthy compile step
-    * [ ] Ubuntu/Debian ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
-    * [ ] Red Hat/Fedora ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
+    * Choose 1 of:
+        * [ ] Build a manylinux wheel of wxPython
+            * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
+        * Build Linux binaries:
+            * [ ] Ubuntu/Debian ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
+            * [ ] Red Hat/Fedora ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
 
 Quality:
 * Automated test coverage of core workflows:

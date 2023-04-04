@@ -29,6 +29,7 @@ Common error scenarios are handled better:
     * Allows user to correct a mistake when defining an URL or Group
 * [ ] Download Group: Allow download of ResourceGroup that lacks a source ([#88](https://github.com/davidfstr/Crystal-Web-Archiver/issues/88))
     * Allows user to use a Group as a mere grouping mechanism, as one would probably expect to be possible
+* [ ] Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
 
 Quality:
 * Automated test coverage of core workflows:
@@ -47,6 +48,10 @@ UI Stabilize:
     * [ ] Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text.
     * [ ] Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/")
 * [ ] Encourage use of Default URL Prefix when adding root URL [(#46)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46)
+
+UI Polish: 🏆 
+* [ ] Task Tree: Remove top-level items that complete [(#78)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/78)
+* [ ] Mac: Add standard application menus; Fix Command-H to hide app [(#25)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/25)
 
 ### v2.1 - Better documentation & marketing
 

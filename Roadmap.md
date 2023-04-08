@@ -17,6 +17,8 @@ Enhanced Linux Support:
     * Choose 1 of:
         * [ ] Build a manylinux wheel of wxPython
             * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
+            * [wxPython's download page](https://wxpython.org/pages/downloads/) also mentions the last attempt to make a manylinux wheel:
+                * > Unfortunately, attempts to pound the wxPython peg into the manylinux1 hole have not been very successful. Maybe manylinux2 will be a better fit.
         * Build Linux binaries:
             * [ ] Ubuntu/Debian ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
             * [ ] Red Hat/Fedora ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))

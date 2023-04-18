@@ -9,7 +9,7 @@ Documentation is correct:
 * Install steps work on all platforms:
     * [ ] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
     * [ ] Fix pipx install on Linux to not take 10+ minutes
-        * See the "avoid a lengthy compile step" item elsewhere in this release
+        * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
 Enhanced Linux Support:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))

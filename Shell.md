@@ -33,7 +33,7 @@ Resource('https://xkcd.com/')
 >>> first_comic
 Resource('https://xkcd.com/1/')
 
->>> first_comic.revisions()
+>>> list(first_comic.revisions())
 [<ResourceRevision 14 for 'https://xkcd.com/1/'>]
 >>> first_comic.default_revision()
 <ResourceRevision 14 for 'https://xkcd.com/1/'>
@@ -45,7 +45,7 @@ Resource('https://xkcd.com/1/')
 >>> some_comic
 Resource('https://xkcd.com/99/')
 
->>> some_comic.revisions()
+>>> list(some_comic.revisions())
 []
 >>> some_comic.default_revision()
 >>> # no default revision

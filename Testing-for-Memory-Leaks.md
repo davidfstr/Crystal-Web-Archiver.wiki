@@ -67,7 +67,7 @@ https://stackoverflow.com/a/133384/604063
 
 ## Profile memory use of Crystal with Heapy (guppy3)
 
-You will need to have Heapy installed first. Crystal 1.5.0b and later includes it by default.
+You will need to have Heapy installed first. Crystal 1.6.0 and later includes it by default.
 
 ```
 $ pip3 install guppy3

@@ -88,4 +88,35 @@ When you're done, exit the shell by pressing Ctrl-D (on macOS and Linux), Ctrl-Z
 now waiting for main window to close...
 ```
 
+### Shell API
+
 There is no officially supported API on the shell at the moment. If you want to write automated scripts that run in the shell, avoid using methods/attributes whose name starts with an underscore (`_`) because those methods/attributes are private or unstable.
+
+### $PYTHONSTARTUP
+
+If you start Crystal with the PYTHONSTARTUP environment variable set to the filepath of a Python .py file, that file will be run in the shell when Crystal starts. That can be useful for automatically importing certain modules or defining certain variables.
+
+For example, if the file `startup.py` exists in the current directory that looks like:
+
+```python
+# startup.py
+from crystal.model import *
+EXCLUDED_URLS = ['a', 'b', 'c']
+```
+
+And you start Crystal using:
+
+```console
+$ PYTHONSTARTUP=startup.py crystal --shell
+>>> 
+```
+
+You can access items imported from `crystal.model` and the `EXCLUDED_URLS` variable defined by `startup.py`:
+
+```console
+>>> Resource
+<class 'crystal.model.Resource'>
+>>> EXCLUDED_URLS
+['a', 'b', 'c']
+>>>
+```

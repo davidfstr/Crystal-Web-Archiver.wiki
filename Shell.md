@@ -108,7 +108,6 @@ And you start Crystal using:
 
 ```console
 $ PYTHONSTARTUP=startup.py crystal --shell
->>> 
 ```
 
 You can access items imported from `crystal.model` and the `EXCLUDED_URLS` variable defined by `startup.py`:

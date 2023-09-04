@@ -2,16 +2,16 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
 
-Documentation is correct:
-* [x] Logo appears correctly on PyPI ([#95](https://github.com/davidfstr/Crystal-Web-Archiver/issues/95))
-* Tutorials in README completable on all platforms:
-    * [x] Support GUI console on (at least) Windows ([#44](https://github.com/davidfstr/Crystal-Web-Archiver/issues/44))
-* Install steps work on all platforms:
-    * [ ] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
+Installation:
+* Binary install steps work on all platforms:
+    * [ ] 💰 Can open Crystal binary on macOS ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
+    * [ ] 💰 Can open Crystal binary installer on Windows, without a publisher warning ([#144](https://github.com/davidfstr/Crystal-Web-Archiver/issues/144))
+* Source install steps work on all platforms:
+    * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
     * [ ] Fix pipx install on Linux to not take 10+ minutes
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
-Enhanced Linux Support:
+Linux Binaries & CI:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 * Build a Linux binary OR find another way to avoid a lengthy compile step
     * Choose 1 of:

@@ -2,7 +2,16 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
 
-Installation:
+Entice to install:
+* [ ] README: Add intro/sizzle video showing how to download various sites [#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140)
+    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
+        * Does reduce bandwidth load on real xkcd.
+        * Does prevent instructions from breaking.
+        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
+* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
+    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
+
+Easy to install for early adopters:
 * Binary install steps work on all platforms:
     * [ ] Can open Crystal binary on macOS ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
@@ -13,7 +22,7 @@ Installation:
     * [ ] Fix pipx install on Linux to not take 10+ minutes
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
-Linux Binaries & CI:
+Easy to install for early adopters, on Linux:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 * Build a Linux binary OR find another way to avoid a lengthy compile step
     * Choose 1 of:
@@ -25,79 +34,71 @@ Linux Binaries & CI:
             * [ ] Ubuntu/Debian .deb ([related to #90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
             * [ ] Red Hat/Fedora .rpm ([related to #91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
 
-Common error scenarios are handled better:
-* [ ] Add URL: Encourage use of Default URL Prefix when adding root URL
+Stabilize open experience from Finder/Explorer/Nautilus:
+* [ ] Make it easy to double-click a .crystalproj on Windows/Linux to open it ([#123](https://github.com/davidfstr/Crystal-Web-Archiver/issues/123))
+* [ ] Self-viewable projects // Include copy of the latest Crystal binary in every .crystalproj ([#131](https://github.com/davidfstr/Crystal-Web-Archiver/issues/132))
+* [ ] Include README inside .crystalproj explaining what it is and how to access its contents ([#122](https://github.com/davidfstr/Crystal-Web-Archiver/issues/122))
+
+Harder to make mistakes. Easier to correct mistakes.
+* [ ] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") (NEEDS ISSUE)
+* [ ] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. (NEEDS ISSUE)
+* [ ] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
     * Avoids various serving errors on more modern websites
-* [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
-* [ ] Edit: Support editing a URL or a Group's properties after creation
+* [ ] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
     * Allows user to correct a mistake when defining an URL or Group
-* [x] Download Group: Allow download of ResourceGroup that lacks a source ([#88](https://github.com/davidfstr/Crystal-Web-Archiver/issues/88))
-    * Allows user to use a Group as a mere grouping mechanism, as one would probably expect to be possible
-* [ ] Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
+* [ ] Edit URL: Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
+* [ ] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))
+* [ ] Add URL/Group: (Bonus) Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
+
+Legal:
+* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [ ] Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
+
+### v3.0 - Welcome end users
+
+Easy to install for end users:
+* Easy to run on Mac, from Mac App Store:
+    * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
+* Easy to run on Windows, from Windows App Store:
+    * ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
+    * [ ] Submit .exe to Windows App Store
+* Easy to run on Linux, from local package managers:
+    * [ ] Submit .deb to Debian (& Ubuntu) package repository
+    * [ ] Submit .rpm to Fedora (& Red Hat) package repository
+
+Branding:
+* [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
+* [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
+
+Easy to create first project:
+* [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
+
+Easy to create first URL:
+* One/both of:
+    * [ ] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
+    * [ ] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
+
+Easy to create first group:
+* [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
+
+Easy to serve first URL:
+* [ ] Log Drawer: Animate open/close ([#134](https://github.com/davidfstr/Crystal-Web-Archiver/issues/134))
+
+Possible/easy to export:
+* [ ] Support export of project to filesystem (NEEDS ISSUE)
+    * A user asked about this in [#119](https://github.com/davidfstr/Crystal-Web-Archiver/issues/119)
+* [ ] Support export of project to static file server (like GitHub Pages) ([#41](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41))
 
 Quality:
 * Automated test coverage of core workflows:
     * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
 
-UI Stabilize:
-* Redesign main window in general:
-  [(#39)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/39)
-    * [ ] Section headers
-    * [ ] "Edit" button
-    * [ ] Crystal branding
-* Improve "Add Root URL" and "Add Group" dialogs:
-    * [ ] Make titles for Root URLs and Groups be optional [(#37)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37)
-    * [ ] Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
-    * [ ] Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text.
-    * [ ] Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/")
-* [ ] Encourage use of Default URL Prefix when adding root URL [(#46)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46)
-
-UI Polish:
-...
-
-### v2.1 - Better documentation & marketing
-
-Documentation & Marketing:
-* Improve first-time-run documentation:
-    * [ ] README: Add intro/sizzle video showing how to download various sites [#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140)
-    * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README.
-        * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about
-
-Legal:
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] Provide way for early adopters to contribute to development financially:
-    * <s>(?) Donation prompt ([#15](https://github.com/davidfstr/Crystal-Web-Archiver/issues/15))
-    * Consider NOT inserting a Donation prompt now, in favor of:
-        * [ ] Create personal GitHub Sponsor page for myself
-        * [ ] In the About Box, mention ability to contribute:
-            * > If you find this software useful consider making a donation to the [core contributors] (LINK to GitHub Sponsor page).
-        * FUTURE: When a contribution-required feature (like export/distribution or distributed crawling) is introduced, bring up a prompt when a non-contributing user attempts to use the contribution-required feature
-
-### v2.2 - Welcome end users
-
-Easy to run on Linux, from local package managers:
-* [ ] Submit .deb to Debian (& Ubuntu) package repository
-* [ ] Submit .rpm to Fedora (& Red Hat) package repository
-
-Easy to run on Windows, from Windows App Store:
-* ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
-* [ ] Submit .exe to Windows App Store
-
-Easy to run on Mac, for end users:
-* [ ] Fix: Cannot open Crystal on macOS 11 by default, without overriding security settings ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
-    * 💰 Requires an Apple Developer ID certificate ($99/year)
-
-Easy to run on Mac, from Mac App Store:
-* [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
-
-### v2.3+ (Speculative)
+### vFuture+0 Open Source - Other features
 
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 
 * [ ] Support dynamic download of site entirely through browser ([#69](https://github.com/davidfstr/Crystal-Web-Archiver/issues/69))
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
-
----
 
 ### vFuture+0 Commercial - Export/distribution of downloaded sites
 
@@ -131,12 +132,3 @@ Separate from the release of Crystal itself:
 ...as an advanced contribution-required feature
 
 * [ ] Distributed web crawling: Separate out crawling logic such that a centralized "orchestrator" can direct a remote fleet of "crawlers" to quickly capture a large domain that is scheduled to fall off the public internet soon (ex: Geocities, DeviantArt Portfolios, etc).
-
----
-
-### vFuture Misc
-
-* [ ] Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
-    * Does reduce bandwidth load on real xkcd.
-    * Does prevent instructions from breaking.
-    * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.

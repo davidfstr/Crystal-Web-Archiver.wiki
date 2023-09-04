@@ -11,7 +11,7 @@ Entice to install:
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
-Easy to install for early adopters:
+Easy to install for early adopters, on macOS and Windows:
 * Binary install steps work on all platforms:
     * [ ] Can open Crystal binary on macOS ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
         * 💰 Requires an Apple Developer ID certificate ($99/year)

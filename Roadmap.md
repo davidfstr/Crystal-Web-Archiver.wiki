@@ -66,23 +66,26 @@ Easy to install for end users:
     * [ ] Submit .deb to Debian (& Ubuntu) package repository
     * [ ] Submit .rpm to Fedora (& Red Hat) package repository
 
-Branding:
+Branding during first run:
 * [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
+    * Show Crystal logo and icon in first dialog
 * [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 
 Easy to create first project:
 * [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
+    * Eliminate requirement to name & save a project early
 
 Easy to create first URL:
 * One/both of:
-    * [ ] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
     * [ ] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
+    * [ ] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 
 Easy to create first group:
 * [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
 
 Easy to serve first URL:
 * [ ] Log Drawer: Animate open/close ([#134](https://github.com/davidfstr/Crystal-Web-Archiver/issues/134))
+    * Strengthen mental association between pressing View and the Log Drawer that appears
 
 Possible/easy to export:
 * [ ] Support export of project to filesystem (NEEDS ISSUE)
@@ -92,6 +95,7 @@ Possible/easy to export:
 Quality:
 * Automated test coverage of core workflows:
     * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
+    * ... (probably more core workflows missing test coverage)
 
 ### vFuture+0 Open Source - Other features
 
@@ -106,7 +110,7 @@ Any of the following items individually are major enough to warrant a release on
 
 * [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite). [(#41)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41)
     * Does round out final piece of end-to-end preservation lifecycle: capture, retain, & **share**
-    * Does enable removing real xkcd from quickstart instructions. (See next bullet.)
+    * Does enable removing real xkcd from quickstart instructions.
 
 Separate from the release of Crystal itself:
 * [ ] Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:

@@ -3,7 +3,7 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 ### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
 
 Entice to install:
-* [ ] README: Add intro/sizzle video showing how to download various sites [#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140)
+* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
     * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
         * Does reduce bandwidth load on real xkcd.
         * Does prevent instructions from breaking.
@@ -19,7 +19,8 @@ Easy to install for early adopters, on macOS and Windows:
         * 💰 Probably requires some kind of paid certificate from Microsoft
 * Source install steps work on all platforms:
     * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
-    * [ ] Fix pipx install on Linux to not take 10+ minutes
+    * [ ] Verify pipx install on Windows works (NEEDS ISSUE)
+    * [ ] Fix pipx install on Linux to not take 10+ minutes (NEEDS ISSUE)
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
 Easy to install for early adopters, on Linux:

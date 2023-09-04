@@ -61,10 +61,10 @@ Easy to install for end users:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
 * Easy to run on Windows, from Windows App Store:
     * ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
-    * [ ] Submit .exe to Windows App Store
+    * [ ] Submit .exe to Windows App Store (NEEDS ISSUE)
 * Easy to run on Linux, from local package managers:
-    * [ ] Submit .deb to Debian (& Ubuntu) package repository
-    * [ ] Submit .rpm to Fedora (& Red Hat) package repository
+    * [ ] Submit .deb to Debian (& Ubuntu) package repository ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
+    * [ ] Submit .rpm to Fedora (& Red Hat) package repository ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
 
 Branding during first run:
 * [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
@@ -94,7 +94,8 @@ Possible/easy to export:
 
 Quality:
 * Automated test coverage of core workflows:
-    * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication
+    * Download Site Requiring Login: 
+        * [ ] test_can_download_and_serve_a_site_requiring_cookie_authentication ([related to #68](https://github.com/davidfstr/Crystal-Web-Archiver/issues/68))
     * ... (probably more core workflows missing test coverage)
 
 ### vFuture+0 Open Source - Other features

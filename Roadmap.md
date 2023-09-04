@@ -1,6 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v2.0 Final - Welcome early adopters & developer-contributors: Excellent first-run experience. Stable UI. Great documentation.
+### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
 
 Entice to install:
 * [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
@@ -58,7 +58,7 @@ Legal:
 Hangnails:
 * [ ] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))
 
-### v3.0 - Welcome end users
+### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
 Easy to install for end users:
 * Easy to run on Mac, from Mac App Store:

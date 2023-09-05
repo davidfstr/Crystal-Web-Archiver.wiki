@@ -78,6 +78,7 @@ Branding during first run:
 Easy to create first project:
 * [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
     * Eliminate requirement to name & save a project early
+* [ ] Launch: Long delay opening the Save/Load dialog ([#148](https://github.com/davidfstr/Crystal-Web-Archiver/issues/148))
 
 Easy to create first URL:
 * One/both of:
@@ -88,13 +89,17 @@ Easy to create first group:
 * [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
 
 Easy to serve first URL:
+* [ ] View: Long delay opening web browser ([#149](https://github.com/davidfstr/Crystal-Web-Archiver/issues/149))
 * [ ] Log Drawer: Animate open/close ([#134](https://github.com/davidfstr/Crystal-Web-Archiver/issues/134))
     * Strengthen mental association between pressing View and the Log Drawer that appears
 
-Possible/easy to export:
+Easy/possible to export:
 * [ ] Support export of project to filesystem (NEEDS ISSUE)
     * A user asked about this in [#119](https://github.com/davidfstr/Crystal-Web-Archiver/issues/119)
 * [ ] Support export of project to static file server (like GitHub Pages) ([#41](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41))
+
+Easy to quit:
+* [ ] Respond to Quit event from OS correctly ([#150](https://github.com/davidfstr/Crystal-Web-Archiver/issues/150))
 
 Quality:
 * Automated test coverage of core workflows:

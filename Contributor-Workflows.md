@@ -28,7 +28,7 @@ Repeat forever:
     * Upload to PyPI:
         * `PYPI_PASSWORD=...`
         * `poetry build`
-        * `poetry publish --username davidfstr --password $PYPI_PASSWORD`
+        * `poetry publish --username __token__ --password $PYPI_API_TOKEN`
     * Announce the release via blog post, Twitter, etc if desired.
 
 ### Maintainers

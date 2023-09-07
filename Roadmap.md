@@ -75,9 +75,9 @@ Branding during first run:
     * Show Crystal logo and icon in first dialog
 * [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 * Icons:
-    * [ ] Main Window: Add icon for Crystal that appears in top-left corner, for Windows (NEEDS ISSUE)
-    * [ ] Main Window: Add dock icon/title and activity icon/title, for Linux (NEEDS ISSUE)
-    * [ ] Main Window: Use same dock icon when run from source as when run from .app or .exe, for macOS and Windows (NEEDS ISSUE)
+    * [ ] Main Window: Add icon for Crystal that appears in top-left corner, for Windows ([#151](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
+    * [ ] Main Window: Add dock icon/title and activity icon/title, for Linux ([#152](https://github.com/davidfstr/Crystal-Web-Archiver/issues/152))
+    * [ ] Main Window: Use same dock icon when run from source as when run from .app or .exe, for macOS and Windows ([#153](https://github.com/davidfstr/Crystal-Web-Archiver/issues/153))
 
 Easy to create first project:
 * [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))

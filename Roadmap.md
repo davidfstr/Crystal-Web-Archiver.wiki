@@ -61,6 +61,11 @@ Hangnails:
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
 Easy to install for end users:
+* Easy to install/run on Mac, from disk image:
+    * [ ] Mac Installation: Streamline process to install Crystal to Applications folder ([#156](https://github.com/davidfstr/Crystal-Web-Archiver/issues/156))
+* Easy to install/run on Windows, from installer:
+    * [ ] Windows Installer: Offer to open Crystal after install. Offer to add desktop shortcut. ([#155](https://github.com/davidfstr/Crystal-Web-Archiver/issues/155))
+* —
 * Easy to run on Mac, from Mac App Store:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
 * Easy to run on Windows, from Windows App Store:

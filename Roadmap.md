@@ -11,18 +11,6 @@ Entice to install:
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
-Easy to install for early adopters, on macOS and Windows:
-* Binary install steps work on all platforms:
-    * [ ] Can open Crystal binary on macOS ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
-        * 💰 Requires an Apple Developer ID certificate ($99/year)
-    * [ ] Can open Crystal binary installer on Windows, without a publisher warning ([#144](https://github.com/davidfstr/Crystal-Web-Archiver/issues/144))
-        * 💰 Probably requires some kind of paid certificate from Microsoft
-* Source install steps work on all platforms:
-    * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
-    * [ ] Verify pipx install on Windows works (NEEDS ISSUE)
-    * [ ] Fix pipx install on Linux to not take 10+ minutes (NEEDS ISSUE)
-        * See the "avoid a lengthy compile step" item elsewhere in this roadmap
-
 Easy to install for early adopters, on Linux:
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 * Build a Linux binary OR find another way to avoid a lengthy compile step
@@ -34,6 +22,13 @@ Easy to install for early adopters, on Linux:
         * Build Linux binaries, but don't distribute them in official repos yet:
             * [ ] Ubuntu/Debian .deb ([related to #90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
             * [ ] Red Hat/Fedora .rpm ([related to #91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
+
+Easy to install for early adopter developers, on macOS and Windows:
+* Source install steps work on all platforms:
+    * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
+    * [ ] Verify pipx install on Windows works (NEEDS ISSUE)
+    * [ ] Fix pipx install on Linux to not take 10+ minutes (NEEDS ISSUE)
+        * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
 Stabilize open experience from Finder/Explorer/Nautilus:
 * [ ] Make it easy to double-click a .crystalproj on Windows/Linux to open it ([#123](https://github.com/davidfstr/Crystal-Web-Archiver/issues/123))
@@ -61,6 +56,12 @@ Hangnails:
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
 Easy to install for end users:
+* Binary install steps work on all platforms:
+    * [ ] Can open Crystal binary on macOS, without special security bypass ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
+        * 💰 Requires an Apple Developer ID certificate ($99/year)
+    * [ ] Can open Crystal binary installer on Windows, without a publisher warning ([#144](https://github.com/davidfstr/Crystal-Web-Archiver/issues/144))
+        * 💰 Probably requires some kind of paid certificate from Microsoft
+* —
 * Easy to install/run on Mac, from disk image:
     * [ ] Mac Installation: Streamline process to install Crystal to Applications folder ([#156](https://github.com/davidfstr/Crystal-Web-Archiver/issues/156))
 * Easy to install/run on Windows, from installer:
@@ -68,9 +69,11 @@ Easy to install for end users:
 * —
 * Easy to run on Mac, from Mac App Store:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
+        * 💰 Requires an Apple Developer ID certificate ($99/year)
 * Easy to run on Windows, from Windows App Store:
-    * ... (need to investigate localization steps to make Crystal feel more like a native Windows app, if any)
+    * [#] Investigate localization steps to make Crystal feel more like a native Windows app, if any...
     * [ ] Submit .exe to Windows App Store (NEEDS ISSUE)
+        * 💰 Probably requires some kind of paid certificate from Microsoft
 * Easy to run on Linux, from local package managers:
     * [ ] Submit .deb to Debian (& Ubuntu) package repository ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
     * [ ] Submit .rpm to Fedora (& Red Hat) package repository ([#91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))

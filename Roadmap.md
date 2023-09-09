@@ -14,7 +14,7 @@ Entice to install:
 Easy to install for early adopters, on Linux:
 * Build a Linux binary OR find another way to avoid a lengthy compile step
     * Choose 1 of:
-        * [ ] Build Linux binary ([#161](https://github.com/davidfstr/Crystal-Web-Archiver/issues/161))
+        * [ ] Build Linux binary ([#161](https://github.com/davidfstr/Crystal-Web-Archiver/issues/161)) 👈🏻(recommend)
         * [ ] Build a manylinux wheel of wxPython
             * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
             * [wxPython's download page](https://wxpython.org/pages/downloads/) also mentions the last attempt to make a manylinux wheel:
@@ -25,7 +25,7 @@ Easy to install for early adopter developers, on macOS and Windows:
 * Source install steps work on all platforms:
     * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
     * [ ] Verify pipx install on Windows works (NEEDS ISSUE)
-    * [ ] Fix pipx install on Linux to not take 10+ minutes (NEEDS ISSUE)
+    * [#] Fix pipx install on Linux to not take 10+ minutes **(STILL NEEDS ISSUE)**
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
 Stabilize open experience from Finder/Explorer/Nautilus:

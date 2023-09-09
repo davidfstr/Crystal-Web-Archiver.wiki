@@ -12,16 +12,14 @@ Entice to install:
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Easy to install for early adopters, on Linux:
-* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 * Build a Linux binary OR find another way to avoid a lengthy compile step
     * Choose 1 of:
+        * [ ] Build Linux binary ([#161](https://github.com/davidfstr/Crystal-Web-Archiver/issues/161))
         * [ ] Build a manylinux wheel of wxPython
             * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
             * [wxPython's download page](https://wxpython.org/pages/downloads/) also mentions the last attempt to make a manylinux wheel:
                 * > Unfortunately, attempts to pound the wxPython peg into the manylinux1 hole have not been very successful. Maybe manylinux2 will be a better fit.
-        * Build Linux binaries, but don't distribute them in official repos yet:
-            * [ ] Ubuntu/Debian .deb ([related to #90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))
-            * [ ] Red Hat/Fedora .rpm ([related to #91](https://github.com/davidfstr/Crystal-Web-Archiver/issues/91))
+* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
 Easy to install for early adopter developers, on macOS and Windows:
 * Source install steps work on all platforms:

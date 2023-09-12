@@ -86,7 +86,7 @@ Branding during first run:
 * [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 * Icons:
     * [x] Main Window: Add icon for Crystal that appears in top-left corner, for Windows ([#151](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
-    * [ ] Main Window: Add dock icon/title and activity icon/title, for Linux ([#152](https://github.com/davidfstr/Crystal-Web-Archiver/issues/152))
+    * [x] Main Window: Add dock icon/title and activity icon/title, for Linux ([#152](https://github.com/davidfstr/Crystal-Web-Archiver/issues/152))
     * [ ] Main Window: Only show file extension if shown in Finder, for macOS ([#160](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
     * [#] Main Window: Use same dock icon when run from source as when run from .app or .exe, for macOS and Windows ([#153](https://github.com/davidfstr/Crystal-Web-Archiver/issues/153))
 

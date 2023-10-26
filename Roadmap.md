@@ -1,25 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
-
-Entice to install:
-* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
-    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
-        * Does reduce bandwidth load on real xkcd.
-        * Does prevent instructions from breaking.
-        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
-* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
-    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
-
-Easy to install for early adopters, on Linux:
-* Build a Linux binary OR find another way to avoid a lengthy compile step
-    * Choose 1 of:
-        * [ ] Build Linux binary ([#161](https://github.com/davidfstr/Crystal-Web-Archiver/issues/161)) 👈🏻(recommend)
-        * [ ] Build a manylinux wheel of wxPython
-            * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
-            * [wxPython's download page](https://wxpython.org/pages/downloads/) also mentions the last attempt to make a manylinux wheel:
-                * > Unfortunately, attempts to pound the wxPython peg into the manylinux1 hole have not been very successful. Maybe manylinux2 will be a better fit.
-* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
+### v1.7.0 - Improve first-time run experience
 
 Easy to install for early adopter developers, on macOS and Windows:
 * Source install steps work on all platforms:
@@ -44,12 +25,33 @@ Harder to make mistakes. Easier to correct mistakes.
 * [ ] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))
 * [ ] Add URL/Group: (Bonus) Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
 
+Hangnails:
+* [ ] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))
+
+### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
+
+Entice to install:
+* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
+    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
+        * Does reduce bandwidth load on real xkcd.
+        * Does prevent instructions from breaking.
+        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
+* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
+    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
+
+Easy to install for early adopters, on Linux:
+* Build a Linux binary OR find another way to avoid a lengthy compile step
+    * Choose 1 of:
+        * [ ] Build Linux binary ([#161](https://github.com/davidfstr/Crystal-Web-Archiver/issues/161)) 👈🏻(recommend)
+        * [ ] Build a manylinux wheel of wxPython
+            * Last attempt was in Aug 2022 on [this thread](https://discuss.wxpython.org/t/linux-wheels-with-manylinux2010/34167/19), [this PR](https://github.com/wxWidgets/Phoenix/pull/2231), and this [set of wheel files](https://extras.wxpython.org/wxPython4/extras/manylinux-test/)
+            * [wxPython's download page](https://wxpython.org/pages/downloads/) also mentions the last attempt to make a manylinux wheel:
+                * > Unfortunately, attempts to pound the wxPython peg into the manylinux1 hole have not been very successful. Maybe manylinux2 will be a better fit.
+* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
+
 Legal:
 * [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
 * [ ] Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
-
-Hangnails:
-* [ ] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))
 
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 

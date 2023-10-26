@@ -5,7 +5,7 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 Easy to install for early adopter developers, on macOS and Windows:
 * Source install steps work on all platforms:
     * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
-    * [ ] Verify pipx install on Windows works (NEEDS ISSUE)
+    * [x] Verify pipx install on Windows works (NEEDS ISSUE)
     * [#] Fix pipx install on Linux to not take 10+ minutes **(STILL NEEDS ISSUE)**
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
@@ -89,7 +89,7 @@ Branding during first run:
 * Icons:
     * [x] Main Window: Add icon for Crystal that appears in top-left corner, for Windows ([#151](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
     * [x] Main Window: Add dock icon/title and activity icon/title, for Linux ([#152](https://github.com/davidfstr/Crystal-Web-Archiver/issues/152))
-    * [ ] Main Window: Only show file extension if shown in Finder, for macOS ([#160](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
+    * [x] Main Window: Only show file extension if shown in Finder, for macOS ([#160](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
     * [#] Main Window: Use same dock icon when run from source as when run from .app or .exe, for macOS and Windows ([#153](https://github.com/davidfstr/Crystal-Web-Archiver/issues/153))
 
 Easy to create first project:

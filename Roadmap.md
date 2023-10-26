@@ -29,9 +29,9 @@ Easy to install for early adopter developers, on macOS and Windows:
         * See the "avoid a lengthy compile step" item elsewhere in this roadmap
 
 Stabilize open experience from Finder/Explorer/Nautilus:
-* [ ] Make it easy to double-click a .crystalproj on Windows/Linux to open it ([#123](https://github.com/davidfstr/Crystal-Web-Archiver/issues/123))
+* [x] Make it easy to double-click a .crystalproj on Windows/Linux to open it ([#123](https://github.com/davidfstr/Crystal-Web-Archiver/issues/123))
+* [x] Include README inside .crystalproj explaining what it is and how to access its contents ([#122](https://github.com/davidfstr/Crystal-Web-Archiver/issues/122))
 * [ ] Self-viewable projects // Include copy of the latest Crystal binary in every .crystalproj ([#131](https://github.com/davidfstr/Crystal-Web-Archiver/issues/132))
-* [ ] Include README inside .crystalproj explaining what it is and how to access its contents ([#122](https://github.com/davidfstr/Crystal-Web-Archiver/issues/122))
 
 Harder to make mistakes. Easier to correct mistakes.
 * [ ] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") (NEEDS ISSUE)

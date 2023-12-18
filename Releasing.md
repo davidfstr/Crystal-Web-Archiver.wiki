@@ -4,7 +4,7 @@ To release a new version of Crystal:
 * Ensure all the automated tests pass.
 * Review/revise the release notes.
 * Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).
-* Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
+* Smoke test: Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
   a simple web page like https://xkcd.com/ .
 * Draft a new Release on GitHub, with the same description as in the release notes,
   and upload the related binaries.

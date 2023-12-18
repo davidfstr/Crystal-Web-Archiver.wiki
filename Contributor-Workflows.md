@@ -11,7 +11,8 @@ Repeat forever:
     * 🎗️ Every release generally must have at least one [releaseworthy issue].
     * 🎗️ Recommend including at least one [low-priority issue] in each release to ensure they're not completely starved for attention.
 * If sufficient tasks have been completed to cut a release, then actually **cut a release**:
-    * Update the version number in `src/crystal/__init__.py` if not already done.
+    * Update the version number in `src/crystal/__init__.py` (and other places).
+        * `test_version.py` will verify that all copies of the version number are updated.
     * Ensure all the automated tests pass.
     * Review/revise the release notes.
     * Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).

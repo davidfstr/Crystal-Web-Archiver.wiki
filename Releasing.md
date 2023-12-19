@@ -6,14 +6,13 @@ To release a new version of Crystal:
 * Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).
 * Smoke test: Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
   a simple web page like https://xkcd.com/ .
-* Draft a new Release on GitHub, with the same description as in the release notes,
-  and upload the related binaries.
-* Update the README to point to the latest binaries.
+* Update the README to point to where the latest binaries will be.
 * Tag the Git commit as `v#.#.#` for the version:
     * `CRYSTAL_VERSION=$(python3 -c "import crystal; print(crystal.__version__)")`
     * `git tag v$CRYSTAL_VERSION`
     * `git push origin --tags`
-* Publish the new Release on GitHub
+* Draft/publish a new Release on GitHub, with the same description as in the release notes,
+  and upload the related binaries.
 * Upload to PyPI:
     * `PYPI_PASSWORD=...`
     * `poetry build`

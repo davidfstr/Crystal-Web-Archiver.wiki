@@ -2,13 +2,13 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 ### v1.8.0 - Improve install experience and open-project experience
 
-Easy to install for early adopter developers, on macOS and Windows: √ (with binary and pipx)
+Easy to install for early adopter developers, on macOS and Windows: ✅ (with binary and pipx)
 
 Easy to install for early adopters, on Linux:
 * [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
-Stabilize open experience from Finder/Explorer/Nautilus: √ (with icons and double-click behavior)
+Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and double-click behavior)
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
 

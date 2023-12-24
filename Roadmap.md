@@ -1,20 +1,14 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.7.0 - Improve install experience and open-project experience
+### v1.8.0 - Improve install experience and open-project experience
 
-Easy to install for early adopter developers, on macOS and Windows:
-* Source install steps work on all platforms:
-    * [x] Fix pipx install on macOS to not fail ([#96](https://github.com/davidfstr/Crystal-Web-Archiver/issues/96))
-    * [x] Verify pipx install on Windows works
+Easy to install for early adopter developers, on macOS and Windows: √ (with binary and pipx)
 
 Easy to install for early adopters, on Linux:
 * [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
-Stabilize open experience from Finder/Explorer/Nautilus:
-* [x] Make it easy to double-click a .crystalproj on Windows/Linux to open it ([#123](https://github.com/davidfstr/Crystal-Web-Archiver/issues/123))
-* [x] Include README inside .crystalproj explaining what it is and how to access its contents ([#122](https://github.com/davidfstr/Crystal-Web-Archiver/issues/122))
-* [ ] Self-viewable projects // Include copy of the latest Crystal binary in every .crystalproj ([#131](https://github.com/davidfstr/Crystal-Web-Archiver/issues/132))
+Stabilize open experience from Finder/Explorer/Nautilus: √ (with icons and double-click behavior)
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
 

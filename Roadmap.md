@@ -23,14 +23,14 @@ Entice to install:
 
 Harder to make mistakes. Easier to correct mistakes.
 * [ ] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
-* [ ] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
+* [x] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
 * [ ] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
     * Avoids various serving errors on more modern websites
 * [ ] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
     * Allows user to correct a mistake when defining an URL or Group
 * [ ] Edit URL: Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
-* [ ] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))
-* [ ] Add URL/Group: (Bonus) Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
+* [x] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))
+* [x] Add URL/Group: (Bonus) Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
 
 Hangnails:
 * [ ] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))

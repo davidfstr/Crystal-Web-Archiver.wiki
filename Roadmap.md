@@ -10,6 +10,8 @@ Easy to install for early adopters, on Linux:
 
 Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and double-click behavior)
 
+* Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label...
+
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
 
 Entice to install:

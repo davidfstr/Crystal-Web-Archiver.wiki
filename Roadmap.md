@@ -64,9 +64,9 @@ Easy to install for end users:
 * Easy to run on Mac, from Mac App Store:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
-* Easy to run on Windows, from Windows App Store:
+* Easy to run on Windows, from Windows Store:
     * [#] Investigate localization steps to make Crystal feel more like a native Windows app, if any...
-    * [ ] Submit .exe to Windows App Store (NEEDS ISSUE)
+    * [ ] Submit .exe to Windows App Store ([#181](https://github.com/davidfstr/Crystal-Web-Archiver/issues/181))
         * 💰 Probably requires some kind of paid certificate from Microsoft
 * Easy to run on Linux, from local package managers:
     * [ ] Submit .deb to Debian (& Ubuntu) package repository ([#90](https://github.com/davidfstr/Crystal-Web-Archiver/issues/90))

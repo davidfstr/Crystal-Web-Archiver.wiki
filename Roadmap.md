@@ -12,6 +12,7 @@ Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and dou
 
 Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label:
 
+* [ ] Download: Don't crash when downloading an empty group ([#170](https://github.com/davidfstr/Crystal-Web-Archiver/issues/170))
 * ...
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
@@ -91,6 +92,7 @@ Easy to create first URL:
 * One/both of:
     * [ ] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
     * [ ] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
+* [ ] Better error messages for common error types ([#180](https://github.com/davidfstr/Crystal-Web-Archiver/issues/180))
 
 Easy to create first group:
 * [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))

@@ -31,7 +31,7 @@ Harder to make mistakes. Easier to correct mistakes.
 * [x] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
 * [ ] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
     * Avoids various serving errors on more modern websites
-* [ ] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
+* [x] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
     * Allows user to correct a mistake when defining an URL or Group
 * [ ] Edit URL: Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
 * [x] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))

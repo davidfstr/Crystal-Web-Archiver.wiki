@@ -8,3 +8,5 @@ Normally when a HTML web page is downloaded, any images, fonts, JavaScript, CSS,
 To avoid automatically downloading embedded URLs that match a particular URL pattern, create a new Group with the desired URL pattern and check the "Do not download" advanced option:
 <img width="670" alt="Screen Shot 2024-01-20 at 9 56 29 PM" src="https://github.com/davidfstr/Crystal-Web-Archiver/assets/764688/0eca2088-ac0d-48d7-bef7-9d7ac02d9532">
 <img width="958" alt="Screen Shot 2024-01-20 at 9 56 55 PM" src="https://github.com/davidfstr/Crystal-Web-Archiver/assets/764688/6d08f679-0851-4d18-88d2-d71215dd522d">
+
+Note that a URL will be marked as 🚫 only if it is in at least 1 "do not group" group AND it is not in any groups which are not marked as "do not download".

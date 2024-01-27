@@ -10,7 +10,7 @@ Welcome to the Crystal Web Archiver wiki!
 * Advanced:
     * [[Command Line Interface]]
     * [[Shell]]
-    * [["Do not Download" Groups]]
+    * [[Do‐not‐Download Groups]]
 
 **Developer Guides:**
 * [[Architecture]]

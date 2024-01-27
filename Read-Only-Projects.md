@@ -1,4 +1,4 @@
-A `*.crystalproj` project in Crystal can sometimes be opened in a **read-only mode**.
+A `*.crystalproj` project in Crystal can be opened in **read-only mode**.
 
 ### How does a read-only project behave differently?
 

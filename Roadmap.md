@@ -12,7 +12,7 @@ Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and dou
 
 Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label:
 
-* [ ] Download: Don't crash when downloading an empty group ([#170](https://github.com/davidfstr/Crystal-Web-Archiver/issues/170))
+* [x] Download: Don't crash when downloading an empty group ([#170](https://github.com/davidfstr/Crystal-Web-Archiver/issues/170))
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
 

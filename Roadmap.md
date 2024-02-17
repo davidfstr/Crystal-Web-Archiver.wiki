@@ -48,9 +48,10 @@ Easy to install for early adopters, on Linux:
 Follow-ons to recently introduced features:
 * [ ] Do not Download: Persist this option after reopening project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
 
-High-value features:
+High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
     * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.
+* [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84))
 
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 

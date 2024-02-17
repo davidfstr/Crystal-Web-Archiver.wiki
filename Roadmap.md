@@ -4,10 +4,6 @@ For smaller items, please see the [open issue list](https://github.com/davidfstr
 
 Easy to install for early adopter developers, on macOS and Windows: ✅ (with binary and pipx)
 
-Easy to install for early adopters, on Linux:
-* [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
-* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
-
 Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and double-click behavior)
 
 Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label:
@@ -42,6 +38,12 @@ Hangnails:
 Legal:
 * [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
 * [ ] Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
+
+### v2.1
+
+Easy to install for early adopters, on Linux:
+* [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
+* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 

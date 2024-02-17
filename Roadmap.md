@@ -45,6 +45,13 @@ Easy to install for early adopters, on Linux:
 * [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
+Follow-ons to recently introduced features:
+* [ ] Do not Download: Persist this option after reopening project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
+
+High-value features:
+* [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
+    * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.
+
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
 Branding during README:

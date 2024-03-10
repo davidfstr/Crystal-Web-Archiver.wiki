@@ -24,7 +24,7 @@ Entice to install:
 Harder to make mistakes. Easier to correct mistakes.
 * [x] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
 * [x] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
-* [ ] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
+* [x] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
     * Avoids various serving errors on more modern websites
 * [x] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
     * Allows user to correct a mistake when defining an URL or Group

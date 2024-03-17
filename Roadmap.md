@@ -60,7 +60,7 @@ Branding during README:
 * [ ] Branding: Consider changing name from "Crystal Web Archiver" to "Crystal" ([#158](https://github.com/davidfstr/Crystal-Web-Archiver/issues/158))
 * [ ] Branding: Change PyPI package name from "crystal-web" to "crystal" ([#159](https://github.com/davidfstr/Crystal-Web-Archiver/issues/159))
 
-Easy to install for end users:
+Easy to install for end users (Part 1):
 * Binary install steps work on all platforms:
     * [ ] Can open Crystal binary on macOS, without special security bypass ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
@@ -71,7 +71,8 @@ Easy to install for end users:
     * [ ] Mac Installation: Streamline process to install Crystal to Applications folder ([#156](https://github.com/davidfstr/Crystal-Web-Archiver/issues/156))
 * Easy to install/run on Windows, from installer:
     * [ ] Windows Installer: Offer to open Crystal after install. Offer to add desktop shortcut. ([#155](https://github.com/davidfstr/Crystal-Web-Archiver/issues/155))
-* —
+
+Easy to install for end users (Part 2):
 * Easy to run on Mac, from Mac App Store:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
         * 💰 Requires an Apple Developer ID certificate ($99/year)

@@ -1,6 +1,6 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.8.0 - Improve install experience and open-project experience
+### v1.8.0 - Improve install experience, open-project experience, and first-run experience
 
 Easy to install for early adopter developers, on macOS and Windows: ✅ (with binary and pipx)
 
@@ -9,17 +9,6 @@ Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and dou
 Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label:
 
 * [x] Download: Don't crash when downloading an empty group ([#170](https://github.com/davidfstr/Crystal-Web-Archiver/issues/170))
-
-### v2.0 Final - Welcome early adopters & developer-contributors: Good first-run experience. Good documentation. Stable UI.
-
-Entice to install:
-* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
-    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
-        * Does reduce bandwidth load on real xkcd.
-        * Does prevent instructions from breaking.
-        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
-* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
-    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Harder to make mistakes. Easier to correct mistakes.
 * [x] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
@@ -34,6 +23,17 @@ Harder to make mistakes. Easier to correct mistakes.
 
 Hangnails:
 * [x] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))
+
+### v2.0 Final - Welcome early adopters & developer-contributors: Good documentation. Stable UI.
+
+Entice to install:
+* [▶︎] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
+    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
+        * Does reduce bandwidth load on real xkcd.
+        * Does prevent instructions from breaking.
+        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
+* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
+    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Legal:
 * [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))

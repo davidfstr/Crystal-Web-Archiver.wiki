@@ -26,24 +26,48 @@ Hangnails:
 
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good documentation. Stable UI.
 
+Audience assumptions for v2.0:
+* Knows what a "URL" is. Can be taught to copy from browser's address bar.
+
 Entice to install:
 * [▶︎] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
-    * Alter quickstart to use a *mirrored* copy of xkcd as an example, rather than the real xkcd.
-        * Does reduce bandwidth load on real xkcd.
+    * Draft script:
+        * [x] Download a web page
+        * [x] Download a simple web site
+        * [ ] Download a complex web site
+    * [ ] Consider remove jargon "root" from various places, like "New Root URL".
+        * Perhaps "New Root URL" could be "New Page" instead?
+        * Should the shortcut ⌘R (for "New Root URL") be changed to something else?
+            - Maybe not. Not a lot of alternatives that are easy to type,
+              especially with the left hand. ⌘D, ⌘E
+    * [ ] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
+        * Does reduce bandwidth load on real site.
         * Does prevent instructions from breaking.
         * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
+Streamline the "download web page" and "download simple web site" experiences, in the intro/sizzle video:
+* [ ] When the “New Root URL” dialog appears, introduce the "Download URL Immediately" option, checked by default, to eliminate an extra click to start downloading the new URL. ⏳
+* [ ] When the “New Root URL” dialog appears, introduce the "Create Group to Download Entire Site" option, unchecked by default, to eliminate manual creation (and download) of a group covering the entire site. ⏳
+* —
+* [ ] Closing/reopening a project restores any (download) tasks that were in progress. ⏳
+    * AKA: Support resume of (download) tasks when project reopened ([#115](https://github.com/davidfstr/Crystal-Web-Archiver/issues/115))
+* [ ] A top-level (download) task can be cancelled manually, now that they cannot be automatically cancelled by closing a project. ⏳
+
 Legal:
-* [ ] Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-* [ ] Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
+* [ ] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+    * Probably one of the Polyform licenses.
+* [ ] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
 
 ### v2.1
 
-Easy to install for early adopters, on Linux:
-* [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
-* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
+Streamline the "download complex web site" experience, in the intro/sizzle video:
+* [ ] Error pages are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
+* [ ] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
+* ... (maybe more items, as the script for that part of the video is fleshed out further)
+
+### v2.2
 
 Follow-ons to recently introduced features:
 * [ ] Do not Download: Persist this option after reopening project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
@@ -53,6 +77,10 @@ High-value features (Choose 1 or 2):
     * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.
 * [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84))
 * [ ] Support resume of (download) tasks when project reopened ([#115](https://github.com/davidfstr/Crystal-Web-Archiver/issues/115))
+
+Easy to install for early adopters, on Linux:
+* [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
+* [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 

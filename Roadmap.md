@@ -11,9 +11,13 @@ Entice to install:
         * [x] Download a web page
         * [x] Download a simple web site
         * [ ] Download a complex web site
-    * [ ] Consider remove jargon "root" from various places, like "New Root URL".
-        * Perhaps "New Root URL" could be "New Page" instead?
-        * Should the shortcut ⌘R (for "New Root URL") be changed to something else?
+    * [ ] Consider remove/minimize jargon "root" and "URL" from various places, like "New Root URL".
+        * Change "New Root URL" → "New Root Page" or "New Page"
+        * Change icon from (a bare ⚓) → (a 📄 with an ⚓ superimposed).
+            * Pro: Aligns with icon for a regular "page" (📄)
+            * Pro: Looks like an "anchored page"
+            * Con: Cannot use Unicode icon to represent on macOS/Linux inside the [New Group > Source] dropdown.
+        * ✖️ Change shortcut ⌘R (for "New Root URL") → «something else»
             - Maybe not. Not a lot of alternatives that are easy to type,
               especially with the left hand. ⌘D, ⌘E
     * [ ] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.

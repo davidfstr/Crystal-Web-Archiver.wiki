@@ -1,29 +1,5 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v1.8.0 - Improve install experience, open-project experience, and first-run experience
-
-Easy to install for early adopter developers, on macOS and Windows: ✅ (with binary and pipx)
-
-Stabilize open experience from Finder/Explorer/Nautilus: ✅ (with icons and double-click behavior)
-
-Consider additional issues with the [topic-firstrun](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue+is%3Aopen+label%3Atopic-firstrun) label:
-
-* [x] Download: Don't crash when downloading an empty group ([#170](https://github.com/davidfstr/Crystal-Web-Archiver/issues/170))
-
-Harder to make mistakes. Easier to correct mistakes.
-* [x] Add URL: Accept common types of loosely formatted URLs like "xkcd.com" (which rounds to "https://xkcd.com/") ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
-* [x] Add URL: Default to "https://" rather than "http://". Ideally as a placeholder rather than as regular text. ([#172](https://github.com/davidfstr/Crystal-Web-Archiver/issues/172))
-* [x] Add URL: Encourage use of Default URL Prefix when adding root URL ([#46](https://github.com/davidfstr/Crystal-Web-Archiver/issues/46))
-    * Avoids various serving errors on more modern websites
-* [x] Edit URL/Group: Allow edit of Root URLs and Groups after creation ([#98](https://github.com/davidfstr/Crystal-Web-Archiver/issues/98))
-    * Allows user to correct a mistake when defining an URL or Group
-* [x] Edit URL: Right-Click non-URL: Still shows a contextual menu ([#94](https://github.com/davidfstr/Crystal-Web-Archiver/issues/94))
-* [x] Add URL/Group: Make titles for Root URLs and Groups be optional ([#37](https://github.com/davidfstr/Crystal-Web-Archiver/issues/37))
-* [x] Add URL/Group: (Bonus) Wider and adjustable "Add Root URL" and "Add Group" dialogs [(#38)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/38)
-
-Hangnails:
-* [x] Add ⚓ and 📁 icons everywhere that URLs and Groups mentioned in UI ([#138](https://github.com/davidfstr/Crystal-Web-Archiver/issues/138))
-
 ### v2.0 Final - Welcome early adopters & developer-contributors: Good documentation. Stable UI.
 
 Audience assumptions for v2.0:

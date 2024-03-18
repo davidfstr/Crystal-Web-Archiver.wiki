@@ -43,14 +43,14 @@ Legal:
 ### v2.1
 
 Streamline the "download complex web site" experience, in the intro/sizzle video:
-* [ ] Error pages are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
+* [ ] Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
 * [ ] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
 * ... (maybe more items, as the script for that part of the video is fleshed out further)
 
 ### v2.2
 
 Follow-ons to recently introduced features:
-* [ ] Do not Download: Persist this option after reopening project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
+* [ ] Do not Download (from v1.8): Persist this option after reopening a project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
 
 High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))

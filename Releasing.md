@@ -3,7 +3,7 @@ To release a new version of Crystal:
     * `test_version.py` will verify that all copies of the version number are updated.
 * Ensure all the automated tests pass.
 * Review/revise the release notes.
-* Rebuild the Mac and Windows binary (on the earliest supported Mac/Windows versions).
+* Rebuild the Mac and Windows binary on the earliest supported Mac/Windows versions, as documented in the README.
 * Smoke test: Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
   a simple web page like https://xkcd.com/ .
 * Update the README to point to where the latest binaries will be.

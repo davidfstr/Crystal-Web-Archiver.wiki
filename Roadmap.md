@@ -48,14 +48,10 @@ Streamline the "download complex web site" experience, in the intro/sizzle video
 
 ### v2.2
 
-Follow-ons to recently introduced features:
-* [ ] Do not Download (from v1.8): Persist this option after reopening a project ([#191](https://github.com/davidfstr/Crystal-Web-Archiver/issues/191))
-
 High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
     * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.
 * [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84))
-* [ ] Support resume of (download) tasks when project reopened ([#115](https://github.com/davidfstr/Crystal-Web-Archiver/issues/115))
 
 Easy to install for early adopters, on Linux:
 * [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
@@ -64,8 +60,8 @@ Easy to install for early adopters, on Linux:
 ### v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
 Branding during README:
-* [ ] Branding: Consider changing name from "Crystal Web Archiver" to "Crystal" ([#158](https://github.com/davidfstr/Crystal-Web-Archiver/issues/158))
-* [ ] Branding: Change PyPI package name from "crystal-web" to "crystal" ([#159](https://github.com/davidfstr/Crystal-Web-Archiver/issues/159))
+* [.] Branding: Consider changing name from "Crystal Web Archiver" to "Crystal" ([#158](https://github.com/davidfstr/Crystal-Web-Archiver/issues/158))
+* [#] Branding: Change PyPI package name from "crystal-web" to "crystal" ([#159](https://github.com/davidfstr/Crystal-Web-Archiver/issues/159))
 
 Easy to install for end users (Part 1):
 * Binary install steps work on all platforms:
@@ -95,11 +91,6 @@ Branding during first run:
 * [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
     * Show Crystal logo and icon in first dialog
 * [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
-* Icons:
-    * [x] Main Window: Add icon for Crystal that appears in top-left corner, for Windows ([#151](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
-    * [x] Main Window: Add dock icon/title and activity icon/title, for Linux ([#152](https://github.com/davidfstr/Crystal-Web-Archiver/issues/152))
-    * [x] Main Window: Only show file extension if shown in Finder, for macOS ([#160](https://github.com/davidfstr/Crystal-Web-Archiver/issues/151))
-    * [#] Main Window: Use same dock icon when run from source as when run from .app or .exe, for macOS and Windows ([#153](https://github.com/davidfstr/Crystal-Web-Archiver/issues/153))
 
 Easy to create first project:
 * [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))

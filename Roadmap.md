@@ -65,7 +65,7 @@ Branding during README:
 
 Easy to install for end users (Part 1):
 * Binary install steps work on all platforms:
-    * [ ] Can open Crystal binary on macOS, without special security bypass ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
+    * [x] Can open Crystal binary on macOS, without special security bypass ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
     * [ ] Can open Crystal binary installer on Windows, without a publisher warning ([#144](https://github.com/davidfstr/Crystal-Web-Archiver/issues/144))
         * 💰 Probably requires some kind of paid certificate from Microsoft

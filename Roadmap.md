@@ -33,7 +33,7 @@ Streamline the "download web page" and "download simple web site" experiences, i
 * —
 * [x] Closing/reopening a project restores any (download) tasks that were in progress. ⏳
     * AKA: Support resume of (download) tasks when project reopened ([#115](https://github.com/davidfstr/Crystal-Web-Archiver/issues/115))
-* [ ] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL.
+* [ ] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 
 Legal:
 * [ ] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))

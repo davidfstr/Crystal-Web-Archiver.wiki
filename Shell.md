@@ -11,7 +11,9 @@ Use exit() or Ctrl-D (i.e. EOF) to exit.
 >>> 
 ```
 
-After a project is opened, you can manipulate it in the shell:
+The graphical Open/Create Project dialog will still appear and you can use it to open a project.
+
+After a project is opened, you can manipulate it in the shell with the `project` variable:
 
 ```python
 >>> project
@@ -87,6 +89,23 @@ When you're done, exit the shell by pressing Ctrl-D (on macOS and Linux), Ctrl-Z
 >>> ^D
 now waiting for main window to close...
 ```
+
+### Headless Shell
+
+You can also open a project directly with a headless shell:
+
+```console
+$ crystal --shell --headless MyDownloadedWebsite.crystalproj
+Crystal 1.10.0 (Python 3.12.2)
+Type "help" for more information.
+Variables "project" and "window" are available.
+Use exit() or Ctrl-D (i.e. EOF) to exit.
+>>> 
+```
+
+No graphical dialogs or windows will be shown when Crystal is run as `--headless`.
+
+The `project` variable can still be used to access the opened Project.
 
 ### Shell API
 

@@ -6,6 +6,7 @@ Welcome to the Crystal Web Archiver wiki!
 * How to download a website that requires login
 
 **User Guides:**
+* [[Serving a Downloaded Project]]
 * [[Read Only Projects]]
 * Advanced:
     * [[Command Line Interface]]

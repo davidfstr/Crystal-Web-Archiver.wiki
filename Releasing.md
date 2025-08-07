@@ -4,6 +4,7 @@ To release a new version of Crystal:
 * Ensure all the automated tests pass.
 * Review/revise the release notes.
 * Rebuild the Mac and Windows binary on the earliest supported Mac/Windows versions, as documented in the README.
+    * These binaries can be rebuilt in GitHub Actions: Go to the "ci" job, press the "Run workflow" button, enable the "Build distribution artifact for macOS and Windows" checkbox, and press the colored "Run workflow" button.
 * Smoke test: Install/test the built binaries on a fresh Mac/Windows VM, attempting to download/serve
   a simple web page like https://xkcd.com/ .
 * Update the README to point to where the latest binaries will be.

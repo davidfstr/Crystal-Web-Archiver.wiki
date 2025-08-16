@@ -29,7 +29,12 @@ Entice to install:
 
 First-run experience & branding improvements:
 * [x] Branding corner in main window contains full design ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
-* [ ] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
+* [ ] ⭐(next) The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
+
+Streamline the "download complex web site" experience, in the intro/sizzle video:
+* [ ] ⭐(next) Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
+* [ ] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
+* ... (maybe more items, as the script for that part of the video is fleshed out further)
 
 Legal:
 * [ ] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
@@ -37,13 +42,6 @@ Legal:
 * [ ] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
 
 ### v2.1
-
-Streamline the "download complex web site" experience, in the intro/sizzle video:
-* [ ] Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
-* [ ] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
-* ... (maybe more items, as the script for that part of the video is fleshed out further)
-
-### v2.2
 
 High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
@@ -87,18 +85,18 @@ Easy to install for end users (Part 2):
 Branding during first run:
 * [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
     * Show Crystal logo and icon in first dialog
-* [ ] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
+* [x] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 
 Easy to create first project:
-* [ ] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
+* [x] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
     * Eliminate requirement to name & save a project early
-* [ ] Launch: Long delay opening the Save/Load dialog ([#148](https://github.com/davidfstr/Crystal-Web-Archiver/issues/148))
+* [#] ~~Launch: Long delay opening the Save/Load dialog ([#148](https://github.com/davidfstr/Crystal-Web-Archiver/issues/148))~~
 
 Easy to create first URL:
 * One/both of:
     * [ ] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
     * [ ] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
-* [ ] Better error messages for common error types ([#180](https://github.com/davidfstr/Crystal-Web-Archiver/issues/180))
+* [ ] Better error messages for common download error types ([#180](https://github.com/davidfstr/Crystal-Web-Archiver/issues/180))
 
 Easy to create first group:
 * [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))

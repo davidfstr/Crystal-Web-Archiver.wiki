@@ -11,6 +11,10 @@ Entice to install:
         * [x] Download a web page
         * [x] Download a simple web site
         * [ ] Download a complex web site
+    * [ ] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
+        * Does reduce bandwidth load on real site.
+        * Does prevent instructions from breaking.
+        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
     * [ ] Consider remove/minimize jargon "root" and "URL" from various places, like "New Root URL".
         * Change "New Root URL" → "New Root Page" or "New Page"
         * Change icon from (a bare ⚓) → (a 📄 with an ⚓ superimposed).
@@ -20,14 +24,11 @@ Entice to install:
         * ✖️ Change shortcut ⌘R (for "New Root URL") → «something else»
             - Maybe not. Not a lot of alternatives that are easy to type,
               especially with the left hand. ⌘D, ⌘E
-    * [ ] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
-        * Does reduce bandwidth load on real site.
-        * Does prevent instructions from breaking.
-        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
-Streamline the "download web page" and "download simple web site" experiences, in the intro/sizzle video:
+First-run experience & branding improvements:
+* [x] Branding corner in main window contains full design ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 * [ ] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 
 Legal:

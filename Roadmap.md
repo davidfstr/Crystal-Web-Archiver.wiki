@@ -28,11 +28,6 @@ Entice to install:
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Streamline the "download web page" and "download simple web site" experiences, in the intro/sizzle video:
-* [x] When the “New Root URL” dialog appears, introduce the "Download URL Immediately" option, checked by default, to eliminate an extra click to start downloading the new URL. ⏳
-* [x] When the “New Root URL” dialog appears, introduce the "Create Group to Download Entire Site" option, unchecked by default, to eliminate manual creation (and download) of a group covering the entire site. ⏳
-* —
-* [x] Closing/reopening a project restores any (download) tasks that were in progress. ⏳
-    * AKA: Support resume of (download) tasks when project reopened ([#115](https://github.com/davidfstr/Crystal-Web-Archiver/issues/115))
 * [ ] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 
 Legal:

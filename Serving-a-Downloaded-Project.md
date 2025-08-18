@@ -11,6 +11,8 @@ By default served projects can only be accessed on the same computer where Cryst
 ```console
 $ crystal --serve --headless --host 0.0.0.0 MyDownloadedWebsite.crystalproj
 Server started at: http://0.0.0.0:2797
+Read-only mode automatically enabled for remote access (--host 0.0.0.0).
+To allow remote modifications, restart with --no-readonly.
 Press Ctrl-C to stop.
 ```
 
@@ -18,6 +20,16 @@ You can also customize the `--port` that Crystal is served on:
 
 ```console
 $ crystal --serve --headless --host 0.0.0.0 --port 8080 MyDownloadedWebsite.crystalproj
+Server started at: http://0.0.0.0:8080
+Read-only mode automatically enabled for remote access (--host 0.0.0.0).
+To allow remote modifications, restart with --no-readonly.
+Press Ctrl-C to stop.
+```
+
+Projects are served as `--readonly` by default when made available to remote computers. To allow remote modifications, specify `--no-readonly`:
+
+```console
+$ crystal --serve --headless --host 0.0.0.0 --port 8080 --no-readonly MyDownloadedWebsite.crystalproj
 Server started at: http://0.0.0.0:8080
 Press Ctrl-C to stop.
 ```

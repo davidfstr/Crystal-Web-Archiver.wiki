@@ -32,7 +32,7 @@ First-run experience & branding improvements:
 * [ ] ⭐(next) The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 
 Streamline the "download complex web site" experience, in the intro/sizzle video:
-* [.] ⭐(next) Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
+* [x] Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
 * [x] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
 * ... (maybe more items, as the script for that part of the video is fleshed out further)
 

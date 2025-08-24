@@ -15,15 +15,6 @@ Entice to install:
         * Does reduce bandwidth load on real site.
         * Does prevent instructions from breaking.
         * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
-    * [ ] Consider remove/minimize jargon "root" and "URL" from various places, like "New Root URL".
-        * Change "New Root URL" → "New Root Page" or "New Page"
-        * Change icon from (a bare ⚓) → (a 📄 with an ⚓ superimposed).
-            * Pro: Aligns with icon for a regular "page" (📄)
-            * Pro: Looks like an "anchored page"
-            * Con: Cannot use Unicode icon to represent on macOS/Linux inside the [New Group > Source] dropdown.
-        * ✖️ Change shortcut ⌘R (for "New Root URL") → «something else»
-            - Maybe not. Not a lot of alternatives that are easy to type,
-              especially with the left hand. ⌘D, ⌘E
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
@@ -91,6 +82,17 @@ Easy to create first project:
 * [x] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
     * Eliminate requirement to name & save a project early
 * [#] ~~Launch: Long delay opening the Save/Load dialog ([#148](https://github.com/davidfstr/Crystal-Web-Archiver/issues/148))~~
+
+Easy to understand interface and concepts at a glance:
+* [ ] Consider remove/minimize jargon "root" and "URL" from various places, like "New Root URL".
+    * Change "New Root URL" → "New Root Page" or "New Page"
+    * Change icon from (a bare ⚓) → (a 📄 with an ⚓ superimposed).
+        * Pro: Aligns with icon for a regular "page" (📄)
+        * Pro: Looks like an "anchored page"
+        * Con: Cannot use Unicode icon to represent on macOS/Linux inside the [New Group > Source] dropdown.
+    * ✖️ Change shortcut ⌘R (for "New Root URL") → «something else»
+        - Maybe not. Not a lot of alternatives that are easy to type,
+          especially with the left hand. ⌘D, ⌘E
 
 Easy to create first URL:
 * One/both of:

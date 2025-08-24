@@ -94,7 +94,7 @@ Easy to create first project:
 
 Easy to create first URL:
 * One/both of:
-    * [ ] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
+    * [x] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
     * [x] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 * [ ] Better error messages for common download error types ([#180](https://github.com/davidfstr/Crystal-Web-Archiver/issues/180))
 

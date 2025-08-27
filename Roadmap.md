@@ -34,6 +34,9 @@ Legal:
 
 ### v2.1
 
+Fix read-only project bugs:
+* [5 bugs as of 2025-08-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)
+
 High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
     * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.

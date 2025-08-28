@@ -12,3 +12,14 @@ Crystal's primary author [David Foster](https://github.com/davidfstr) has spent 
 
 Open source licenses, using [the OSI definition of "open source"](https://opensource.org/osd), do not allow restricting commercial distribution, making it a poor fit for Crystal. As mentioned above, Crystal's primary author does not wish Crystal to be sold by others without him receiving any payment.
 
+## Can I contribute code to Crystal despite the noncommercial license?
+
+Yes! Crystal welcomes code contributions. The PolyForm Noncommercial license only affects how Crystal as a whole is distributed. It does not restrict your ability to contribute code or your rights as a contributor.
+
+As a contributor:
+- You retain full copyright over your contributions
+- You can use your contributed code in other projects under any license you choose
+- Your contributions become part of Crystal under the same PolyForm Noncommercial license
+- There is no exclusive assignment of rights. You simply grant Crystal permission to use your contribution under its existing license.
+
+This is similar to how many projects work: your contribution becomes part of the larger work while you retain your rights to the original contribution.

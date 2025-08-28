@@ -24,4 +24,7 @@ Welcome to the Crystal Web Archiver wiki!
 * Misc:
     * [[Testing for Memory Leaks]]
 
+**Other Guides:**
+* [[License FAQ]]
+
 For a list of all pages, see the right sidebar.

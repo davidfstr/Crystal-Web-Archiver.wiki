@@ -28,7 +28,7 @@ Streamline the "download complex web site" experience, in the intro/sizzle video
 * ... (maybe more items, as the script for that part of the video is fleshed out further)
 
 Legal:
-* [ ] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
+* [x] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
     * Probably one of the Polyform licenses.
 * [ ] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
 

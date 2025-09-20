@@ -1,9 +1,9 @@
 Welcome to the Crystal Web Archiver wiki!
 
 **[Tutorials](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-):**
-* How to download a static website
-* How to download a dynamic website
-* How to download a website that requires login
+* [How to download a simple website](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-simple-website)
+* [How to download a complex website](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-simple-website)
+    * See also: [[Complex Website Download Examples]]
 
 **User Guides:**
 * [[Serving a Downloaded Project]]

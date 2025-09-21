@@ -2,7 +2,7 @@ Welcome to the Crystal Web Archiver wiki!
 
 **[Tutorials](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial):**
 * [How to download a simple website](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-simple-website)
-* [How to download a complex website](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-simple-website)
+* [How to download a complex website](https://github.com/davidfstr/Crystal-Web-Archiver#tutorial-complex-website)
     * See also: [[Complex Website Download Examples]]
 
 **User Guides:**

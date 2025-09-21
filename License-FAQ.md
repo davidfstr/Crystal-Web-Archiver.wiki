@@ -4,13 +4,17 @@
 
 [**PolyForm Noncommercial 1.0.0**](https://polyformproject.org/licenses/noncommercial/1.0.0/) is the specific license that Crystal uses. It allows wide noncommercial distribution of the unmodified Crystal program. It does however disallow *commercial* distribution; **you may not sell copies of Crystal nor may you incorporate code from Crystal into works which are themselves sold**.
 
+## Why is source code available?
+
+Crystal's primary author [David Foster](https://github.com/davidfstr) believes that any tool intended for generating *long-lived* archive files should have available source code. Having source available allows archivists to efficiently reverse engineer any data format details that weren’t sufficiently documented by the app author.
+
 ## Why is commerical use disallowed?
 
-Crystal's primary author [David Foster](https://github.com/davidfstr) has spent over 10 years of effort developing Crystal and does not wish that it be sold by others without him receiving any payment.
+David has spent over 10 years of effort developing Crystal and does not wish that it be sold by others without him receiving any compensation.
 
 ## Why isn't Crystal using an open source license?
 
-Open source licenses, using [the OSI definition of "open source"](https://opensource.org/osd), do not allow restricting commercial distribution, making it a poor fit for Crystal. As mentioned above, Crystal's primary author does not wish Crystal to be sold by others without him receiving any payment.
+Open source licenses, using [the OSI definition of "open source"](https://opensource.org/osd), do not allow restricting commercial distribution, making it a poor fit for Crystal. As mentioned above, David does not wish Crystal to be sold by others without him receiving any payment.
 
 ## Can I contribute code to Crystal despite the noncommercial license?
 

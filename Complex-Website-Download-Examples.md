@@ -1,5 +1,7 @@
 Below are a few examples of complex sites, and the techniques required to download them successfully.
 
+> **Needs Update:** The following examples were written for Crystal 1.x and target real websites rather than archived versions of websites. It is likely that some steps are outdated. If you encounter issues please [file a bug](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
+
 ### To download a website with dynamically generated links (ex: [The Pragmatic Engineer]):
 
 * Open Crystal and create a new project, call it "Pragmatic Engineer".

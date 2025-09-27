@@ -135,7 +135,7 @@ Quality:
 
 Any of the following items individually are major enough to warrant a release on their own ([**releaseworthy**](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aopen+is%3Aissue+label%3Areleaseworthy)):
 
-* [ ] Support dynamic download of site entirely through browser ([#69](https://github.com/davidfstr/Crystal-Web-Archiver/issues/69))
+* [x] Support dynamic download of site entirely through browser ([#69](https://github.com/davidfstr/Crystal-Web-Archiver/issues/69))
 * [ ] Support rewriting URLs on the *frontend* in JavaScript, which is necessary to archive more-modern sites that load many resources using JavaScript that cannot be fully statically analyzed to extract URLs in advance. 🧠 ([#8](https://github.com/davidfstr/Crystal-Web-Archiver/issues/8))
 
 ### vFuture+0 Commercial - Export/distribution of downloaded sites
@@ -147,13 +147,13 @@ Any of the following items individually are major enough to warrant a release on
     * Does enable removing real xkcd from quickstart instructions.
 
 Separate from the release of Crystal itself:
-* [ ] Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:
-    * [ ] TMFFA -> tmffa.daarchive.net [(#60)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/60)
-    * [ ] PRFI -> rakhal.daarchive.net [(#61)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/61)
+* Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:
+    * [x] TMFFA -> tmffa.daarchive.net [(#60)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/60)
+    * [x] PRFI -> rakhal.daarchive.net [(#61)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/61)
     * [ ] (??) Apple Support Area -> ???.daarchive.net
         * ⚖️ Has special legal considerations: Would Apple disapprove of distributing the old files from this area?
     * –––
-    * [ ] xkcd -> xkcd.daarchive.net
+    * [x] xkcd -> xkcd.daarchive.net
         * 🎗 Needs special robots.txt to prevent indexing, because original site still online
     * [ ] (??) OtakuWorld + The Big KiSS Page + Jenniverse -> (multiple!)
         * 🎗 Needs special robots.txt to prevent indexing, because original site still online

@@ -1,34 +1,5 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
-### v2.0 Final - Welcome early adopters & developer-contributors: Good documentation. Stable UI.
-
-Audience assumptions for v2.0:
-* Knows what a "URL" is. Can be taught to copy from browser's address bar.
-
-Entice to install:
-* [x] README: Revise tutorial:
-    * Draft script:
-        * [#] Download a web page
-        * [x] Download a simple web site
-        * [x] Download a complex web site
-    * [x] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
-        * Does reduce bandwidth load on real site.
-        * Does prevent instructions from breaking.
-        * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
-
-First-run experience & branding improvements:
-* [x] Branding corner in main window contains full design ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
-* [x] The Entity Tree contains an empty state - visible immediately upon creating any new project - that suggests the user get started by adding a root URL. ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
-
-Streamline the "download complex web site" experience, in the intro/sizzle video:
-* [x] Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
-* [x] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
-
-Legal:
-* [x] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
-    * Probably one of the Polyform licenses.
-* [#] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
-
 ### v2.1
 
 Entice to install:

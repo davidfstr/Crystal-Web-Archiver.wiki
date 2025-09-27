@@ -1,5 +1,8 @@
 For smaller items, please see the [open issue list](https://github.com/davidfstr/Crystal-Web-Archiver/issues).
 
+Symbol Key:
+* {❙ ❙: 웃} = Pause until non-trivial number of users, to merit the extra level of polish done by these features
+
 ### v2.1
 
 Entice to install:
@@ -15,21 +18,17 @@ Fix read-only project bugs:
 * [1 bug as of 2025-09-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)
 
 High-value features (Choose 1 or 2):
+* [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84)) 👈(DF recommends)
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))
     * Already have initial UI for this, behind the `NewGroupDialog._SHOW_SEQUENTIAL_OPTION` feature flag.
-* [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84))
 
-Easy to install for early adopters, on Linux:
+{❙ ❙: 웃} Easy to install for early adopters, on Linux:
 * [ ] Fix install on Linux to not take 10+ minutes ([#166](https://github.com/davidfstr/Crystal-Web-Archiver/issues/166))
 * [ ] Add Fedora to CI ([#93](https://github.com/davidfstr/Crystal-Web-Archiver/issues/93))
 
-### v3.0 - Welcome end users: Great first-run experience. Great documentation.
+### {❙ ❙: 웃} v3.0 - Welcome end users: Great first-run experience. Great documentation.
 
-Branding during README:
-* [x] Branding: Consider changing name from "Crystal Web Archiver" to "Crystal" ([#158](https://github.com/davidfstr/Crystal-Web-Archiver/issues/158))
-* [#] Branding: Change PyPI package name from "crystal-web" to "crystal" ([#159](https://github.com/davidfstr/Crystal-Web-Archiver/issues/159))
-
-Easy to install for end users (Part 1):
+{❙ ❙: 웃} Easy to install for end users (Part 1):
 * Binary install steps work on all platforms:
     * [x] Can open Crystal binary on macOS, without special security bypass ([#20](https://github.com/davidfstr/Crystal-Web-Archiver/issues/20))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
@@ -41,7 +40,7 @@ Easy to install for end users (Part 1):
 * Easy to install/run on Windows, from installer:
     * [ ] Windows Installer: Offer to open Crystal after install. Offer to add desktop shortcut. ([#155](https://github.com/davidfstr/Crystal-Web-Archiver/issues/155))
 
-Easy to install for end users (Part 2):
+{❙ ❙: 웃} Easy to install for end users (Part 2):
 * Easy to run on Mac, from Mac App Store:
     * [ ] Build/submit .app for Mac App Store (with M1 support too) ([#42](https://github.com/davidfstr/Crystal-Web-Archiver/issues/42))
         * 💰 Requires an Apple Developer ID certificate ($99/year)
@@ -56,14 +55,12 @@ Easy to install for end users (Part 2):
 Branding during first run:
 * [ ] Better start dialog/window ([#113](https://github.com/davidfstr/Crystal-Web-Archiver/issues/113))
     * Show Crystal logo and icon in first dialog
+        * Maybe the first window is just an untitled project?
+            * ✅ Already has branding.
+            * 👉 May want to add an easy "Open" call-to-action button
 * [x] Main Window: Improve Crystal branding in lower-left corner ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
 
-Easy to create first project:
-* [x] Support untitled projects ([#102](https://github.com/davidfstr/Crystal-Web-Archiver/issues/102))
-    * Eliminate requirement to name & save a project early
-* [#] ~~Launch: Long delay opening the Save/Load dialog ([#148](https://github.com/davidfstr/Crystal-Web-Archiver/issues/148))~~
-
-Easy to understand interface and concepts at a glance:
+{❙ ❙: 웃} Easy to understand interface and concepts at a glance:
 * [ ] Consider remove/minimize jargon "root" and "URL" from various places, like "New Root URL".
     * Change "New Root URL" → "New Root Page" or "New Page"
     * Change icon from (a bare ⚓) → (a 📄 with an ⚓ superimposed).
@@ -75,20 +72,17 @@ Easy to understand interface and concepts at a glance:
           especially with the left hand. ⌘D, ⌘E
 
 Easy to create first URL:
-* One/both of:
-    * [x] Main Window: Add section headers ([#97](https://github.com/davidfstr/Crystal-Web-Archiver/issues/97))
-    * [x] Main Window: Add empty state for top pane ("URLs and Groups") ([#137](https://github.com/davidfstr/Crystal-Web-Archiver/issues/137))
 * [ ] Better error messages for common download error types ([#180](https://github.com/davidfstr/Crystal-Web-Archiver/issues/180))
 
-Easy to create first group:
+{❙ ❙: 웃} Easy to create first group:
 * [ ] Add Group: Warn when trying to create group using pattern with no wildcards ([#77](https://github.com/davidfstr/Crystal-Web-Archiver/issues/77))
 
-Easy to serve first URL:
+{❙ ❙: 웃} Easy to serve first URL:
 * [ ] View: Long delay opening web browser ([#149](https://github.com/davidfstr/Crystal-Web-Archiver/issues/149))
 * [ ] Log Drawer: Animate open/close ([#134](https://github.com/davidfstr/Crystal-Web-Archiver/issues/134))
     * Strengthen mental association between pressing View and the Log Drawer that appears
 
-Easy/possible to export:
+{❙ ❙: 웃} Easy/possible to export:
 * [ ] Support export of project to filesystem (NEEDS ISSUE)
     * A user asked about this in [#119](https://github.com/davidfstr/Crystal-Web-Archiver/issues/119)
 * [ ] Support export of project to static file server (like GitHub Pages) ([#41](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41))

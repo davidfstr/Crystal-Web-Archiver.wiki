@@ -8,7 +8,7 @@ Audience assumptions for v2.0:
 Entice to install:
 * [x] README: Revise tutorial:
     * Draft script:
-        * [x] Download a web page
+        * [#] Download a web page
         * [x] Download a simple web site
         * [x] Download a complex web site
     * [x] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
@@ -33,11 +33,15 @@ Legal:
 
 Entice to install:
 * [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
+    * Draft script, probably based on the tutorial:
+        * [ ] Download a web page
+        * [ ] Download a simple web site
+        * [ ] Download a complex web site
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Fix read-only project bugs:
-* [5 bugs as of 2025-08-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)
+* [1 bug as of 2025-09-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)
 
 High-value features (Choose 1 or 2):
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))

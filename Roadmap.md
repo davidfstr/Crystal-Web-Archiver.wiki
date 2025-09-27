@@ -6,17 +6,15 @@ Audience assumptions for v2.0:
 * Knows what a "URL" is. Can be taught to copy from browser's address bar.
 
 Entice to install:
-* [▶︎] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
+* [x] README: Revise tutorial:
     * Draft script:
         * [x] Download a web page
         * [x] Download a simple web site
-        * [ ] Download a complex web site
-    * [ ] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
+        * [x] Download a complex web site
+    * [x] Alter quickstart to use a *mirrored* copy of {xkcd, The Pragmatic Engineer} as an example, rather than the real site.
         * Does reduce bandwidth load on real site.
         * Does prevent instructions from breaking.
         * But does require ability to easily export sites in format amenable to hosting on GitHub Pages.
-* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
-    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 First-run experience & branding improvements:
 * [x] Branding corner in main window contains full design ([#99](https://github.com/davidfstr/Crystal-Web-Archiver/issues/99))
@@ -25,14 +23,18 @@ First-run experience & branding improvements:
 Streamline the "download complex web site" experience, in the intro/sizzle video:
 * [x] Error pages in the browser are *clearly-identifiable* as originating from Crystal, at least presenting the Crystal logo somewhere.
 * [x] The "Not in Archive" / "Not Downloaded" error page should have (1) a button to download the individual page ⏳ and (2) either a button to go back to the previous page (if there is a previous page) or a button to close the tab (if there is no previous page)
-* ... (maybe more items, as the script for that part of the video is fleshed out further)
 
 Legal:
 * [x] License: Add license that allows others to distribute widely but NOT to sell commercially. Source-Available Shareware. ([#16](https://github.com/davidfstr/Crystal-Web-Archiver/issues/16))
     * Probably one of the Polyform licenses.
-* [ ] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
+* [#] Donations: Provide way for early adopters to contribute to development financially ([#147](https://github.com/davidfstr/Crystal-Web-Archiver/issues/147))
 
 ### v2.1
+
+Entice to install:
+* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
+* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
+    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 
 Fix read-only project bugs:
 * [5 bugs as of 2025-08-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)

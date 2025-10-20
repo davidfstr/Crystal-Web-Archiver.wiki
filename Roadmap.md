@@ -6,11 +6,6 @@ Symbol Key:
 ### v2.1
 
 Entice to install:
-* [ ] README: Add intro/sizzle video showing how to download various sites ([#140](https://github.com/davidfstr/Crystal-Web-Archiver/issues/140))
-    * Draft script, probably based on the tutorial:
-        * [ ] Download a web page
-        * [ ] Download a simple web site
-        * [ ] Download a complex web site
 * [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
     * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
 

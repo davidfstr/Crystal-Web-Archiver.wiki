@@ -5,13 +5,6 @@ Symbol Key:
 
 ### v2.1
 
-Entice to install:
-* [ ] README: Provide more info about how Crystal's downloaded sites are in a "file format suitable for archival". Suggest expand on the existing bullet with that text in the current README. (NEEDS ISSUE)
-    * [ ] Document .crystalproj package format, and anything else that a digital archivist would care about (NEEDS ISSUE)
-
-Fix read-only project bugs:
-* [1 bug as of 2025-09-26](https://github.com/davidfstr/Crystal-Web-Archiver/issues?q=is%3Aissue%20state%3Aopen%20label%3Atopic-readonly)
-
 High-value features (Choose 1 or 2):
 * [ ] Ability to search for URLs that did not download at all or did not download successfully (with an error) ([#84](https://github.com/davidfstr/Crystal-Web-Archiver/issues/84)) 👈(DF recommends)
 * [ ] Sequential groups ([#110](https://github.com/davidfstr/Crystal-Web-Archiver/issues/110))

@@ -15,7 +15,7 @@ To release a new version of Crystal:
 * Draft/publish a new Release on GitHub, with the same description as in the release notes,
   and upload the related binaries.
 * Upload to PyPI:
-    * `PYPI_PASSWORD=...`
+    * `PYPI_API_TOKEN=...`
     * `poetry build`
     * `poetry publish --username __token__ --password $PYPI_API_TOKEN`
 * Announce the release via blog post, Twitter, etc if desired.

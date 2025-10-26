@@ -75,9 +75,6 @@ Easy to create first URL:
     * A user asked about this in [#119](https://github.com/davidfstr/Crystal-Web-Archiver/issues/119)
 * [ ] Support export of project to static file server (like GitHub Pages) ([#41](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41))
 
-Easy to quit:
-* [ ] Respond to Quit event from OS correctly ([#150](https://github.com/davidfstr/Crystal-Web-Archiver/issues/150))
-
 Quality:
 * Automated test coverage of core workflows:
     * Download Site Requiring Login: 
@@ -98,25 +95,6 @@ Any of the following items individually are major enough to warrant a release on
 * [ ] Support export of downloaded site to plain files that can be deployed to a static file server, either to a custom domain (best) or to a subdirectory within an existing domain (worse, because some URLs may not be as straightforward to rewrite). [(#41)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/41)
     * Does round out final piece of end-to-end preservation lifecycle: capture, retain, & **share**
     * Does enable removing real xkcd from quickstart instructions.
-
-Separate from the release of Crystal itself:
-* Do use the export feature to export & host various notable sites I've archived that have fallen off the internet:
-    * [x] TMFFA -> tmffa.daarchive.net [(#60)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/60)
-    * [x] PRFI -> rakhal.daarchive.net [(#61)](https://github.com/davidfstr/Crystal-Web-Archiver/issues/61)
-    * [ ] (??) Apple Support Area -> ???.daarchive.net
-        * ⚖️ Has special legal considerations: Would Apple disapprove of distributing the old files from this area?
-    * –––
-    * [x] xkcd -> xkcd.daarchive.net
-        * 🎗 Needs special robots.txt to prevent indexing, because original site still online
-    * [ ] (??) OtakuWorld + The Big KiSS Page + Jenniverse -> (multiple!)
-        * 🎗 Needs special robots.txt to prevent indexing, because original site still online
-        * –––
-        * -> *.otakuworld.daarchive.net
-        * -> jenniverse.daarchive.net
-        * -> *.unicornjelly.daarchive.net
-        * -> pasteldefender.daarchive.net
-        * -> transsexual.daarchive.net
-        * -> kamishibai.daarchive.net
 
 ### vFuture+1 Commerical - Support distributed crawling
 

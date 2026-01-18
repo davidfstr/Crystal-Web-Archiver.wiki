@@ -155,6 +155,18 @@ You can access items imported from `crystal.model` and the `EXCLUDED_URLS` varia
 >>>
 ```
 
+### Async Support
+
+Crystal's shell supports top-level `await` expressions that use Crystal's internal awaitable testing utilities in the `crystal.tests.util` package. Example:
+
+```python
+from crystal.tests.util.wait import wait_for
+
+await wait_for(lambda: len(T['cr-task-tree'].Tree.Children) == 0)
+```
+
+Awaitables that rely on the `asyncio` event loop are NOT supported.
+
 ## Shell API
 
 There is no officially supported API on the shell at the moment. If you want to write automated scripts that run in the shell, avoid using methods/attributes whose name starts with an underscore (`_`) because those methods/attributes are private or unstable.

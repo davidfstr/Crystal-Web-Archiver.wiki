@@ -1,10 +1,12 @@
 Crystal can be launched with an interactive Python shell. This allows you to perform advanced manipulations on a project manually, and to manipulate projects with automated scripts.
 
+## Quickstart
+
 Tell Crystal to open a shell by passing the `--shell` [CLI](Command%20Line%20Interface) option:
 
 ```console
 $ crystal --shell
-Crystal 1.5.0b (Python 3.8.10)
+Crystal 2.1.0 (Python 3.14.2)
 Type "help" for more information.
 Variables "project" and "window" are available.
 Use exit() or Ctrl-D (i.e. EOF) to exit.
@@ -96,7 +98,7 @@ You can also open a project directly with a headless shell:
 
 ```console
 $ crystal --shell --headless MyDownloadedWebsite.crystalproj
-Crystal 1.10.0 (Python 3.12.2)
+Crystal 2.1.0 (Python 3.14.2)
 Type "help" for more information.
 Variables "project" and "window" are available.
 Use exit() or Ctrl-D (i.e. EOF) to exit.

@@ -127,6 +127,28 @@ Crystal's shell inherits most of the capabilities of [PyREPL from Python 3.13+](
 
 Users have the option to explicitly choose the old basic REPL by setting the environment variable `PYTHON_BASIC_REPL` to 1.
 
+### AI Agent Assistance
+
+Crystal's shell has special support for being controlled by AI coding agents like GitHub Copilot Agent and Claude Code. To signal to Crystal that it is being controlled by an AI agent, **configure/prompt your agent to set the `CRYSTAL_AI_AGENT=True` environment variable** when executing the `crystal` command.
+
+When an AI agent is detected:
+- UI changes are detected and printed automatically when caused by a command the agent ran
+- Warnings are printed for common agent mistakes
+
+There is additional special support for using [mako10k's mcp-shell-server](https://github.com/mako10k/mcp-shell-server) and its `terminal_operate` tool. Configure the MCP server to additionally set `CRYSTAL_MCP_SHELL_SERVER=True` to enable additional behaviors and warnings specific to this tool's limitations. In VS Code's `mcp.json`, use this configuration for mcp-shell-server:
+
+```
+"shell-server": {
+    "type": "stdio",
+    "command": "mcp-shell-server",
+    "args": [],
+    "env": {
+        "CRYSTAL_AI_AGENT": "True",
+        "CRYSTAL_MCP_SHELL_SERVER": "True"
+    }
+},
+```
+
 ### $PYTHONSTARTUP
 
 If you start Crystal with the PYTHONSTARTUP environment variable set to the filepath of a Python .py file, that file will be run in the shell when Crystal starts. That can be useful for automatically importing certain modules or defining certain variables.

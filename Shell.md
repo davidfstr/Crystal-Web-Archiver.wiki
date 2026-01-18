@@ -92,7 +92,7 @@ When you're done, exit the shell by pressing Ctrl-D (on macOS and Linux), Ctrl-Z
 now waiting for main window to close...
 ```
 
-### Headless Shell
+## Headless Shell
 
 You can also open a project directly with a headless shell:
 
@@ -109,9 +109,23 @@ No graphical dialogs or windows will be shown when Crystal is run as `--headless
 
 The `project` variable can still be used to access the opened Project.
 
-### Shell API
+## Shell Features
 
-There is no officially supported API on the shell at the moment. If you want to write automated scripts that run in the shell, avoid using methods/attributes whose name starts with an underscore (`_`) because those methods/attributes are private or unstable.
+### Multi-Line Editing, Copying and Pasting, Colors
+
+Crystal's shell inherits most of the capabilities of [PyREPL from Python 3.13+](https://peps.python.org/pep-0762/), including:
+
+- Multi-line Editing
+    - Editing multi-line blocks provides automatic indentation using four spaces, which is consistent with PEP 8 recommendations. When a line ending with a colon is encountered, the following line is automatically indented utilizing the indentation pattern that is inferred from the first line that contains indentation. Lines are indented with four spaces, and tabs are converted into spaces.
+- Copying and Pasting
+    - In supported terminal emulators, bracketed pasting capability is discovered and used.
+    - For terminal emulators that don’t support this mode, a dedicated paste mode is implemented to allow for easy insertion of multi-line code snippets without triggering immediate execution or indentation issues. Enter manual paste mode by hitting the F3 key. The prompt changes from `>>>` to `(paste)` where users can paste contents from their clipboard or manually type as desired. Once the content is ready, hitting F3 exits paste mode. Then, pressing Enter executes the block.
+- Colors
+    - Prompts are colored.
+    - Typed code has syntax highlighting.
+    - Colors can be disabled using the standard `NO_COLOR` environment variable, or forced by using the standard `FORCE_COLOR` environment variable. A Python-specific environment variable is also available called `PYTHON_COLORS`.
+
+Users have the option to explicitly choose the old basic REPL by setting the environment variable `PYTHON_BASIC_REPL` to 1.
 
 ### $PYTHONSTARTUP
 
@@ -140,3 +154,7 @@ You can access items imported from `crystal.model` and the `EXCLUDED_URLS` varia
 ['a', 'b', 'c']
 >>>
 ```
+
+## Shell API
+
+There is no officially supported API on the shell at the moment. If you want to write automated scripts that run in the shell, avoid using methods/attributes whose name starts with an underscore (`_`) because those methods/attributes are private or unstable.

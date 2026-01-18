@@ -134,6 +134,7 @@ Users have the option to explicitly choose the old basic REPL by setting the env
 Crystal's shell has special support for being controlled by AI coding agents like GitHub Copilot Agent and Claude Code. To signal to Crystal that it is being controlled by an AI agent, **configure/prompt your agent to set the `CRYSTAL_AI_AGENT=True` environment variable** when executing the `crystal` command.
 
 When an AI agent is detected:
+- Builtins for viewing/controlling Crystal's UI are advertised
 - UI changes are detected and printed automatically when caused by a command the agent ran
 - Warnings are printed for common agent mistakes
 

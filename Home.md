@@ -12,6 +12,7 @@ Welcome to the Crystal Web Archiver wiki!
     * [[Command Line Interface]]
     * [[Shell]]
     * [[Do‐not‐Download Groups]]
+    * [[Projects on AWS S3]]
 
 **Developer Guides:**
 * [[Architecture]]

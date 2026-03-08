@@ -59,7 +59,7 @@ $ aws configure
 This saves your Access Key ID and Secret Access Key to your default AWS profile. Then open your project with:
 
 ```
-$ crystal --readonly s3://my-bucket/Website Backups/MySite.crystalproj/
+$ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 ```
 
 **If you are using a dedicated IAM user**, save the credentials to a named profile:
@@ -71,7 +71,7 @@ $ aws configure --profile=crystal_s3_readonly
 Then set the `AWS_PROFILE` environment variable when running Crystal:
 
 ```
-$ AWS_PROFILE=crystal_s3_readonly crystal --readonly s3://my-bucket/Website Backups/MySite.crystalproj/
+$ AWS_PROFILE=crystal_s3_readonly crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 ```
 
 ## Using environment variables

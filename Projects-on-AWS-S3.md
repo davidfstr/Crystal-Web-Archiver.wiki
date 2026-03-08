@@ -4,7 +4,13 @@ Projects opened from S3 are always opened in [read-only mode](Read-Only-Projects
 
 # Setup
 
-## 1. Upload your project to S3
+## 1. (Recommended) Convert to Pack16 format before uploading
+
+Before uploading, consider converting your project's revision storage format to **Pack16**. The Pack16 format bundles groups of 16 consecutive revisions together into uncompressed `.zip` files, increasing the average file size in the revisions directory from about 100 KB to about 1.5 MB. This is significantly more efficient when storing projects on S3, especially if using a storage class with a large minimum billable object size such as S3 Glacier (which has a minimum billable object size of 128 KB).
+
+To convert, open your project locally in Crystal and change the revision storage format to Pack16 in the project settings before uploading.
+
+## 2. Upload your project to S3
 
 Upload your `*.crystalproj` directory to an S3 bucket, preserving its directory structure. You can use the AWS CLI, the AWS Console, or any S3-compatible upload tool.
 
@@ -14,7 +20,7 @@ For example, if your project is at `~/Website Backups/MySite.crystalproj/`, you 
 s3://my-bucket/Website Backups/MySite.crystalproj/
 ```
 
-## 2. Create or choose an IAM user
+## 3. Create or choose an IAM user
 
 You need AWS credentials with permission to read objects from your S3 bucket.
 
@@ -40,7 +46,7 @@ You need AWS credentials with permission to read objects from your S3 bucket.
 
 Replace `my-bucket` and the path with your actual bucket name and project path.
 
-## 3. Create an Access Key
+## 4. Create an Access Key
 
 If your IAM user does not already have an Access Key, create one in the AWS Console under **IAM > Users > (your user) > Security credentials > Access keys**. Save the **Access Key ID** and **Secret Access Key**. You will need both.
 

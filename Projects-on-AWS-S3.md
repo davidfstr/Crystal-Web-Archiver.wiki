@@ -50,11 +50,9 @@ Replace `my-bucket` and the path with your actual bucket name and project path.
 
 If your IAM user does not already have an Access Key, create one in the AWS Console under **IAM > Users > (your user) > Security credentials > Access keys**. Save the **Access Key ID** and **Secret Access Key**. You will need both.
 
-# Running Crystal with an S3 project
+## 5. (Recommended) Save your AWS credentials to a profile
 
-## Using the AWS CLI (recommended)
-
-The simplest approach is to save your credentials using the [AWS CLI](https://aws.amazon.com/cli/) tool, which Crystal can read automatically.
+An easy way to save AWS credentials is to configure the [AWS CLI](https://aws.amazon.com/cli/) tool to use them. Crystal can read the credentials configured for that tool.
 
 **If you are using your regular IAM user account**, run:
 
@@ -62,11 +60,7 @@ The simplest approach is to save your credentials using the [AWS CLI](https://aw
 $ aws configure
 ```
 
-This saves your Access Key ID and Secret Access Key to your default AWS profile. Then open your project with:
-
-```
-$ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
-```
+This saves your Access Key ID and Secret Access Key to your default AWS profile.
 
 **If you are using a dedicated IAM user**, save the credentials to a named profile:
 
@@ -74,15 +68,40 @@ $ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 $ aws configure --profile=crystal_s3_readonly
 ```
 
-Then set the `AWS_PROFILE` environment variable when running Crystal:
+# Running Crystal with an S3 project
+
+## Using the graphical interface
+
+The easiest way to open an S3 project is through Crystal's graphical interface:
+
+1. Launch Crystal (or close any currently open project).
+2. Choose **File > Open Project from S3...** from the menu bar.
+3. Enter the S3 URL of your project (e.g. `s3://my-bucket/Website Backups/MySite.crystalproj/`).
+4. Choose how to provide your AWS credentials:
+   - **Use saved AWS profile** — select a profile previously configured with `aws configure`.
+   - **Enter credentials manually** — enter your Access Key ID and Secret Access Key directly.
+   - Leave both credential fields empty to use boto3's [default credential chain](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html) (environment variables, instance profile, etc.).
+5. Click **Open**.
+
+You can also embed credentials directly in the URL (see [Embedding credentials in the URL](#embedding-credentials-in-the-url) below), in which case the credential section of the dialog is disabled automatically.
+
+## Using the command line interface
+
+Crystal can also open an S3 project through its command line interface.
+
+**If you are using credentials from your default profile**, open your project with:
+
+```
+$ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
+```
+
+**If you are using credentials from a named profile**, set the `AWS_PROFILE` environment variable to the name of the profile to use when running Crystal:
 
 ```
 $ AWS_PROFILE=crystal_s3_readonly crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 ```
 
-## Using environment variables
-
-You can pass credentials explicitly through environment variables:
+**If you want to pass credentials manually**, you can pass them using environment variables:
 
 ```
 $ export AWS_ACCESS_KEY_ID=AKIA...
@@ -90,9 +109,9 @@ $ export AWS_SECRET_ACCESS_KEY=...
 $ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 ```
 
-## Embedding credentials in the URL
+<a name="embedding-credentials-in-the-url"></a>
 
-You can also include credentials directly in the S3 URL. This is convenient for one-off use but be careful not to expose credentials in shell history or scripts:
+You can also include credentials directly in the S3 URL. This is convenient for one-off use, but be careful not to expose credentials in shell history or scripts:
 
 ```
 $ crystal --readonly "s3://$AWS_ACCESS_KEY_ID:$AWS_SECRET_ACCESS_KEY@my-bucket/Website Backups/MySite.crystalproj/?region=us-east-2"

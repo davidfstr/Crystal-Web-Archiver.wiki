@@ -10,6 +10,9 @@ Before uploading, consider converting your project's revision storage format to 
 
 To convert, open your project locally in Crystal and change the revision storage format to Pack16 in the project settings before uploading.
 
+<img width="460" alt="Settings dialog showing the Pack16 revision storage format checked" src="https://github.com/user-attachments/assets/8de4a493-e549-4ce5-b7f9-6c69c87c9020" />
+
+
 ## 2. Upload your project to S3
 
 Upload your `*.crystalproj` directory to an S3 bucket, preserving its directory structure. You can use the AWS CLI, the AWS Console, or any S3-compatible upload tool.
@@ -83,6 +86,8 @@ The easiest way to open an S3 project is through Crystal's graphical interface:
    - Leave both credential fields empty to use boto3's [default credential chain](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html) (environment variables, instance profile, etc.).
 5. Click **Open**.
 
+<img width="500" alt="Crystal's Open Project from S3 dialog" src="https://github.com/user-attachments/assets/b55b1cb1-f912-4e58-85e3-c13de991ee03" />
+
 You can also embed credentials directly in the URL (see [Embedding credentials in the URL](#embedding-credentials-in-the-url) below), in which case the credential section of the dialog is disabled automatically.
 
 ## Using the command line interface
@@ -110,7 +115,6 @@ $ crystal --readonly "s3://my-bucket/Website Backups/MySite.crystalproj/"
 ```
 
 <a name="embedding-credentials-in-the-url"></a>
-
 You can also include credentials directly in the S3 URL. This is convenient for one-off use, but be careful not to expose credentials in shell history or scripts:
 
 ```

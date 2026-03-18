@@ -126,4 +126,4 @@ The `?region=` parameter is recommended when credentials are embedded in the URL
 # Notes
 
 * Projects on S3 are always opened as read-only. Attempting to open an S3 project as writable will result in an error.
-* Crystal downloads the project's entire database file locally when the project is opened. When browsing to individual revisions, only those revisions will be downloaded on demand.
+* Crystal incrementally streams data from the project's database file on demand. When browsing to individual revisions, only those revisions will be downloaded on demand.

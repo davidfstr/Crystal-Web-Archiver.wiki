@@ -12,6 +12,14 @@ To release a new version of Crystal:
     * `CRYSTAL_VERSION=$(python3 -c "import crystal; print(crystal.__version__)")`
     * `git tag v$CRYSTAL_VERSION`
     * `git push origin --tags`
+* Build/push the "Crystal on AWS" container image to public ECR:
+    * `src/crystal_on_aws/deploy.sh --public --release`
+    * This builds the container image, tags it with the version number (e.g. `2.2.0`) and `latest`,
+      and pushes both tags to the public ECR repository.
+    * The script will fail if the version tag already exists in public ECR
+      (bump the version in `pyproject.toml` first).
+    * Existing CloudFormation stacks using the public `latest` tag will pick up the new image
+      on their next stack update.
 * Draft/publish a new Release on GitHub, with the same description as in the release notes,
   and upload the related binaries.
 * Upload to PyPI:

@@ -13,6 +13,7 @@ Welcome to the Crystal Web Archiver wiki!
     * [[Shell]]
     * [[Do‐not‐Download Groups]]
     * [[Projects on AWS S3]]
+    * [[Crystal on AWS]]
 
 **Developer Guides:**
 * [[Architecture]]

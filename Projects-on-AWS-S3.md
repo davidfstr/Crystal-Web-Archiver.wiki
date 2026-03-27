@@ -23,6 +23,15 @@ For example, if your project is at `~/Website Backups/MySite.crystalproj/`, you 
 s3://my-bucket/Website Backups/MySite.crystalproj/
 ```
 
+You must use a [storage class](https://aws.amazon.com/s3/storage-classes/) that provides millisecond access times rather than requiring a restore operation. In practice this means:
+* ✅ S3 Standard -- The **default** storage class used by the AWS Console and `aws` CLI tool
+* ✅ S3 Standard Infrequent Access (IA)
+* ✅ S3 Glacier Instant Retrieval (IR) -- The **coldest** storage class that Crystal can use. Best for long-term archival.
+
+But not:
+* ❌ S3 Glacier Flexible Retrieval -- Requires a restore operation to access
+* ❌ S3 Glacier Deep Archive -- Requires a restore operation to access
+
 ## 3. Create or choose an IAM user
 
 You need AWS credentials with permission to read objects from your S3 bucket.

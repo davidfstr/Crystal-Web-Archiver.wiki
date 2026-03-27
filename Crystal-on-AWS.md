@@ -14,8 +14,6 @@ Crystal can serve an archived website directly from AWS, making it accessible to
 
 Click one of the buttons below to open the AWS CloudFormation Console with the Crystal template pre-loaded:
 
-<!-- TODO: Replace TEMPLATE_S3_URL with actual hosted template URL -->
-
 | | |
 |---|---|
 | **Stable** (latest release) | [![Launch Stack](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home#/stacks/create/review?stackName=crystal-my-site&templateURL=https://crystal-on-aws.s3.us-east-2.amazonaws.com/stable/crystal.cloudformation.yaml&ImageUri=public.ecr.aws/g0h6z3c9/crystal-on-aws:latest&param_ImageUri=public.ecr.aws/g0h6z3c9/crystal-on-aws:latest) |
@@ -27,23 +25,23 @@ Then:
 
 2. **Project S3 URL:** Paste the S3 URL of your `.crystalproj` (e.g. `s3://my-bucket/My Site.crystalproj`). You can copy this directly from the S3 Console.
 
-<!-- TODO: Screenshot of parameter form -->
+<img width="700" alt="Screenshot of parameter form" src="https://github.com/user-attachments/assets/37312739-af43-4f89-8929-061837a59e46" />
 
 3. Leave the **Advanced Options** at their defaults.
 
 4. Scroll down and check the box **"I acknowledge that AWS CloudFormation might create IAM resources with custom names."** This is required because the template creates an IAM role that allows the Lambda function to read your project from S3.
 
-<!-- TODO: Screenshot of IAM acknowledgement checkbox -->
+<img width="500" alt="Screenshot of IAM acknowledgement checkbox" src="https://github.com/user-attachments/assets/407d1bad-15a3-424a-b384-e680fca4fa57" />
 
 5. Click **Create stack**.
 
 6. Wait for the stack status to reach **CREATE_COMPLETE** (typically 2-4 minutes).
 
-<!-- TODO: Screenshot of stack creation in progress / complete -->
+<img width="700" alt="Screenshot of stack creation in progress / complete" src="https://github.com/user-attachments/assets/26b87adb-90d8-454c-b3d0-0cce633fb15d" />
 
 7. Go to the **Outputs** tab. The **SiteUrl1** value is the public URL where your archived site is now accessible.
 
-<!-- TODO: Screenshot of Outputs tab with SiteUrl highlighted -->
+<img width="700" alt="Screenshot of Outputs tab with SiteUrl highlighted" src="https://github.com/user-attachments/assets/9d78ce98-ef80-426e-b5b5-d09028afb972" />
 
 ## Option 2: Manual Deploy
 
@@ -71,7 +69,7 @@ By default, your site is served at an auto-generated URL like `https://abc123.la
 
 2. In the top-right corner of the page, select the **region** matching the one your Crystal stack is deployed in (e.g. "US East (Ohio) us-east-2").
 
-<!-- TODO: Screenshot of region selector in CloudShell -->
+<img width="700" alt="Screenshot of region selector in CloudShell" src="https://github.com/user-attachments/assets/59381a38-f3c9-46eb-a09b-6b3cf6bf065b" />
 
 3. Paste and run this command, replacing `<stack-name>` and `<domain>` with your values:
 
@@ -87,7 +85,7 @@ By default, your site is served at an auto-generated URL like `https://abc123.la
 
 4. The script will display **two CNAME records** to add at your domain registrar. Add both records, then press Enter in CloudShell to continue.
 
-<!-- TODO: Screenshot of CNAME records output -->
+<img width="700" alt="Screenshot of CNAME records output" src="https://github.com/user-attachments/assets/273ef4d0-d61e-48f1-83b0-b5875c0e8a3e" />
 
 5. Wait for the script to finish (typically 5-10 minutes). When complete, your site will be live at `https://mysite.example.com/`.
 

@@ -27,19 +27,21 @@ Then:
 
 <img width="700" alt="Screenshot of parameter form" src="https://github.com/user-attachments/assets/37312739-af43-4f89-8929-061837a59e46" />
 
-3. Leave the **Advanced Options** at their defaults.
+3. (Optional) Under **Password Protection**, enter a **Username** and **Password** to restrict access to the site. Leave both blank for public access.
 
-4. Scroll down and check the box **"I acknowledge that AWS CloudFormation might create IAM resources with custom names."** This is required because the template creates an IAM role that allows the Lambda function to read your project from S3.
+4. Leave the **Advanced Options** at their defaults.
+
+5. Scroll down and check the box **"I acknowledge that AWS CloudFormation might create IAM resources with custom names."** This is required because the template creates an IAM role that allows the Lambda function to read your project from S3.
 
 <img width="500" alt="Screenshot of IAM acknowledgement checkbox" src="https://github.com/user-attachments/assets/407d1bad-15a3-424a-b384-e680fca4fa57" />
 
-5. Click **Create stack**.
+6. Click **Create stack**.
 
-6. Wait for the stack status to reach **CREATE_COMPLETE** (typically 2-4 minutes).
+7. Wait for the stack status to reach **CREATE_COMPLETE** (typically 2-4 minutes).
 
 <img width="700" alt="Screenshot of stack creation in progress / complete" src="https://github.com/user-attachments/assets/26b87adb-90d8-454c-b3d0-0cce633fb15d" />
 
-7. Go to the **Outputs** tab. The **SiteUrl1** value is the public URL where your archived site is now accessible.
+8. Go to the **Outputs** tab. The **SiteUrl1** value is the public URL where your archived site is now accessible.
 
 <img width="700" alt="Screenshot of Outputs tab with SiteUrl highlighted" src="https://github.com/user-attachments/assets/9d78ce98-ef80-426e-b5b5-d09028afb972" />
 
@@ -100,6 +102,17 @@ By default, your site is served at an auto-generated URL like `https://abc123.la
     ```
 
 3. The script will list the resources to be deleted and ask for confirmation. After completion, it will remind you to remove the CNAME records at your registrar.
+
+# (Optional) Password-Protect the Site
+
+You can restrict access to your archived site by requiring visitors to enter a username and password (using HTTP Basic Auth). Since the site is served over HTTPS, credentials are encrypted in transit.
+
+1. Open your stack in the [CloudFormation Console](https://console.aws.amazon.com/cloudformation/).
+2. Click **Update** > **Use current template** > **Next**.
+3. Under **Password Protection**, enter a **Username** and **Password**.
+4. Click through **Next** > **Next** > check the IAM acknowledgement > **Submit**.
+
+Visitors will now be prompted for credentials when they access the site. To remove password protection, update the stack and clear both fields.
 
 # Managing Your Deployment
 

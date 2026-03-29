@@ -179,3 +179,81 @@ The main cost components are:
 - **CloudFront** (custom domain only): Billed per request and per GB of data transfer. Has a free tier (1 TB/month).
 
 For a low-traffic archived site, expect costs on the order of **a few cents per month** beyond S3 storage for the project itself. The main ongoing cost is typically S3 storage for your `.crystalproj`.
+
+# Local Development
+
+This section covers workflows for developers working on the Crystal on AWS codebase itself, using scripts in `src/crystal_on_aws/`.
+
+## Pushing Crystal code changes
+
+Use `deploy-image.sh` to build a new container image and push it to ECR. It automatically refreshes all Lambda functions whose stacks reference the pushed image.
+
+```bash
+# Build and push to your private ECR; refresh all stacks using it
+src/crystal_on_aws/deploy-image.sh
+
+# Build and push to public ECR with the "dev" tag; refresh all stacks using it
+src/crystal_on_aws/deploy-image.sh --public --dev
+
+# Build and push to public ECR with the release tag + "latest"; refresh all stacks using it
+src/crystal_on_aws/deploy-image.sh --public --release
+```
+
+For local development it is frequently useful to build/push Crystal code changes
+to a private ECR image. After your initial push, use `switch-stack-version.sh` (mentioned below) to switch one of your existing stacks to use your private ECR
+version of Crystal.
+
+## Pushing CloudFormation template changes
+
+### To a privately-deployed stack
+
+There is no `deploy-cf-template.sh` target for private stacks. Update the template directly via the AWS Console or CLI:
+
+**AWS Console:** Open the stack → **Update** → **Replace current template** → upload `src/crystal_on_aws/crystal.cloudformation.yaml` → keep all existing parameter values → submit.
+
+**CLI:**
+
+```bash
+STACK_NAME=<stack-name>
+PARAM_KEYS=$(aws cloudformation describe-stacks \
+    --stack-name "${STACK_NAME}" \
+    --query 'Stacks[0].Parameters[].ParameterKey' \
+    --output text)
+PARAMS=()
+for KEY in ${PARAM_KEYS}; do
+    PARAMS+=("ParameterKey=${KEY},UsePreviousValue=true")
+done
+aws cloudformation update-stack \
+    --stack-name "${STACK_NAME}" \
+    --template-body file://src/crystal_on_aws/crystal.cloudformation.yaml \
+    --parameters "${PARAMS[@]}" \
+    --capabilities CAPABILITY_NAMED_IAM
+```
+
+### To the public dev or release template
+
+Use `deploy-cf-template.sh` to upload the template to S3, where the "Launch Stack" buttons reference it:
+
+```bash
+src/crystal_on_aws/deploy-cf-template.sh --public --dev      # Updates the Dev launch button
+src/crystal_on_aws/deploy-cf-template.sh --public --release  # Updates the Stable launch button
+```
+
+> **Note:** This only uploads the template to S3. It does **not** update any already-deployed stacks. Each existing stack continues to use its own copy of the template until manually updated.
+
+## Switching an existing stack to a different image version
+
+Use `switch-stack-version.sh` to point an existing CloudFormation stack at a different Crystal image — without rebuilding or redeploying anything:
+
+```bash
+# Switch to your locally-built private ECR image
+src/crystal_on_aws/switch-stack-version.sh <stack-name>
+
+# Switch to the public dev image (main branch)
+src/crystal_on_aws/switch-stack-version.sh <stack-name> --public --dev
+
+# Switch to the public release image (latest stable)
+src/crystal_on_aws/switch-stack-version.sh <stack-name> --public --release
+```
+
+`ImageRefreshToken` is always bumped, so the stack will re-pull the image even if the tag hasn't changed.

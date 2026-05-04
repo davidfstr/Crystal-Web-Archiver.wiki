@@ -1,3 +1,5 @@
+> **See Also:** This article describes how to use a *local* version of Crystal to open a remote project on AWS S3. If you instead want to run a *remote* version of Crystal that opens a project on AWS S3, see [[Crystal on AWS]] instead.
+
 Crystal has special support for opening projects hosted on [AWS S3](https://aws.amazon.com/s3/). This can be useful if you have large `*.crystalproj` projects that you want to archive in cloud storage while still being able to browse them with Crystal.
 
 Projects opened from S3 are always opened in [read-only mode](Read-Only-Projects).

@@ -1,3 +1,5 @@
+> **See Also:** This article describes how to use a *remote* version of Crystal to open a remote project on AWS S3. If you instead want to run a *local* version of Crystal that opens a project on AWS S3, see [[Projects on AWS S3]] instead.
+
 Crystal can serve an archived website directly from AWS, making it accessible to anyone with a web browser; no need to install Crystal locally. This uses [AWS Lambda](https://aws.amazon.com/lambda/) to run Crystal and [Amazon S3](https://aws.amazon.com/s3/) to store the project.
 
 # Prerequisites
